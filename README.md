@@ -1,530 +1,292 @@
-### Resources of Large Language Models
+# H-AI: LLM-Enabled Hybrid Human–AI Literature Map
 
-#### Publicly Available Models
+This repository accompanies the manuscript **“A Survey on LLM Enabled Hybrid Human-AI.”** It provides a curated map of the literature used to examine how large language models (LLMs) are changing hybrid human–AI (H-AI) systems and to develop the Physical–Cyber–Thinking–Social Spaces for Artificial Intelligence (PCTS-AI) framework.
 
-1. Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer [[Paper](https://arxiv.org/abs/1910.10683)] 
-2. mT5: A massively multilingual pre-trained text-to-text transformer [[Paper](https://arxiv.org/abs/2010.11934)] 
-3. PanGu-α: Large-scale Autoregressive Pretrained Chinese Language Models with Auto-parallel Computation [[Paper](https://arxiv.org/abs/2104.12369)] 
-4. CPM-2: Large-scale Cost-effective Pre-trained Language Models [[Paper](https://arxiv.org/abs/2106.10715)] 
-5. Multitask Prompted Training Enables Zero-Shot Task Generalization [[Paper](https://arxiv.org/abs/2110.08207)] 
-6. GPT-NeoX-20B: An Open-Source Autoregressive Language Model [[Paper](https://arxiv.org/abs/2204.06745)] 
-7. CodeGen: An Open Large Language Model for Code with Multi-Turn Program Synthesis [[Paper](https://arxiv.org/abs/2203.13474)] 
-8. Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks [[Paper](https://arxiv.org/abs/2204.07705)] 
-9. UL2: Unifying Language Learning Paradigms [[Paper](https://arxiv.org/abs/2205.05131)] [
-10. OPT: Open Pre-trained Transformer Language Models [[Paper](https://arxiv.org/abs/2205.01068)] 
-11. No Language Left Behind: Scaling Human-Centered Machine Translation [[Paper](https://arxiv.org/abs/2207.04672)]
-12. BLOOM: A 176B-Parameter Open-Access Multilingual Language Model [[Paper](https://arxiv.org/abs/2211.05100)] 
-13. GLM-130B: An Open Bilingual Pre-trained Model [[Paper](https://arxiv.org/abs/2210.02414)] 
-14. Scaling Instruction-Finetuned Language Models [[Paper](https://arxiv.org/abs/2210.11416)] 
-15. Crosslingual Generalization through Multitask Finetuning [[Paper](https://arxiv.org/abs/2211.01786)] 
-16. Galactica: A Large Language Model for Science [[Paper](https://arxiv.org/abs/2211.09085)] 
-17. OPT-IML: Scaling Language Model Instruction Meta Learning through the Lens of Generalization [[Paper](https://arxiv.org/abs/2212.12017)] 
-18. CodeGeeX: A Pre-Trained Model for Code Generation with Multilingual Evaluations on HumanEval-X [[Paper](https://arxiv.org/abs/2303.17568)] 
-19. Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling [[Paper](https://arxiv.org/abs/2304.01373)] 
-20. LLaMA: Open and Efficient Foundation Language Models [[Paper](https://arxiv.org/abs/2302.13971v1)]
-21. Convex integration above the Onsager exponent for the forced Euler equations [[Paper](https://arxiv.org/abs/2301.00804)]
-22. BLOOM: A 176B-Parameter Open-Access Multilingual Language Model [[Paper](https://arxiv.org/abs/2211.05100)]
-23. Scaling Instruction-Finetuned Language Models [[Paper](https://arxiv.org/abs/2210.11416)]
-24. High-Resolution Image Synthesis with Latent Diffusion Models [[Paper](https://arxiv.org/abs/2112.10752)]
-25. Hierarchical Text-Conditional Image Generation with CLIP Latents [[Paper](https://arxiv.org/abs/2204.06125)]
-26. Robust Speech Recognition via Large-Scale Weak Supervision [[Paper](https://arxiv.org/abs/2212.04356)]
-27. Learning Transferable Visual Models From Natural Language Supervision [[Paper](https://arxiv.org/abs/2103.00020)]
-28. DeBERTa: Decoding-enhanced BERT with Disentangled Attention [[Paper](https://arxiv.org/abs/2006.03654)]
-29. ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators [[Paper](https://arxiv.org/abs/2003.10555)]
-30. XLNet: Generalized Autoregressive Pretraining for Language Understanding [[Paper](https://arxiv.org/abs/1906.08237)]
-31. Language Models are Few-Shot Learners [[Paper](https://arxiv.org/abs/2005.14165)]
-32. PaLM: Scaling Language Modeling with Pathways [[Paper](https://arxiv.org/abs/2204.02311)]
-33. Training Compute-Optimal Large Language Models [[Paper](https://arxiv.org/abs/2203.15556)]
-34. Scaling Language Models: Methods, Analysis & Insights from Training Gopher [[Paper](https://arxiv.org/abs/2112.11446)]
-35. Using DeepSpeed and Megatron to Train Megatron-Turing NLG 530B, A Large-Scale Generative Language Model [[Paper](https://arxiv.org/abs/2201.11990)]
-36. YOLOv7: Trainable bag-of-freebies sets new state-of-the-art for real-time object detectors [[Paper](https://arxiv.org/abs/2207.02696)]
-37. An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale [[Paper](https://arxiv.org/abs/2010.11929)]
-38. Swin Transformer: Hierarchical Vision Transformer using Shifted Windows [[Paper](https://arxiv.org/abs/2103.14030)]
-39. EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks [[Paper](https://arxiv.org/abs/1905.11946)]
-40. Aggregated Residual Transformations for Deep Neural Networks [[Paper](https://arxiv.org/abs/1611.05431)]
-41. A ConvNet for the 2020s [[Paper](https://arxiv.org/abs/2201.03545)]
-42. End-to-End Object Detection with Transformers [[Paper](https://arxiv.org/abs/2005.12872)]
-43. Segment Anything [[Paper](https://arxiv.org/abs/2304.02643)]
-44. Flamingo: a Visual Language Model for Few-Shot Learning [[Paper](https://arxiv.org/abs/2204.14198)]
-45. BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models [[Paper](https://arxiv.org/abs/2301.12597)]
-46. MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models [[Paper](https://arxiv.org/abs/2304.10592)]
-47. Visual Instruction Tuning [[Paper](https://arxiv.org/abs/2304.08485)]
-48. Evaluating Large Language Models Trained on Code [[Paper](https://arxiv.org/abs/2107.03374)]
-49. StarCoder: may the source be with you! [[Paper](https://arxiv.org/abs/2305.06161)]
-50. CodeGen: An Open Large Language Model for Code with Multi-Turn Program Synthesis [[Paper](https://arxiv.org/abs/2203.13474)]
-51. Invariance of the tame fundamental group under base change between algebraically closed fields [[Paper](https://arxiv.org/abs/2005.09690)]
-52. Varying alpha, blinding, and bias in existing measurements [[Paper](https://arxiv.org/abs/2212.00791)]
-53. ProGen: Language Modeling for Protein Generation [[Paper](https://arxiv.org/abs/2004.03497)]
-54. Simple and Controllable Music Generation [[Paper](https://arxiv.org/abs/2306.05284)]
-55. Jukebox: A Generative Model for Music [[Paper](https://arxiv.org/abs/2005.00341)]
-56. HFedMS: Heterogeneous Federated Learning with Memorable Data Semantics in Industrial Metaverse [[Paper](https://arxiv.org/abs/2211.03300)]
-57. Alias-Free Generative Adversarial Networks [[Paper](https://arxiv.org/abs/2106.12423)]
-58. Large Scale GAN Training for High Fidelity Natural Image Synthesis [[Paper](https://arxiv.org/abs/1809.11096)]
-59. WaveNet: A Generative Model for Raw Audio [[Paper](https://arxiv.org/abs/1609.03499)]
-60. Natural TTS Synthesis by Conditioning WaveNet on Mel Spectrogram Predictions [[Paper](https://arxiv.org/abs/1712.05884)]
-61. ByT5: Towards a token-free future with pre-trained byte-to-byte models [[Paper](https://arxiv.org/abs/2105.13626)]
-62. DeepSeek-V3 Technical Report [[Paper](https://arxiv.org/abs/2412.19437)]
-63. Qwen Technical Report [[Paper](https://arxiv.org/abs/2309.16609)]
-64. GPT-4 Technical Report [[Paper](https://arxiv.org/abs/2303.08774)]
-65. Code Llama: Open Foundation Models for Code [[Paper](https://arxiv.org/abs/2308.12950)]
-66. Mistral 7B [[Paper](https://arxiv.org/abs/2310.06825)]
-67. Pythia: A Suite for Analyzing Large Language Models Across Training and Scaling [[Paper](https://arxiv.org/abs/2304.01373)]
-68. Textbooks Are All You Need [[Paper](https://arxiv.org/abs/2306.11644)]
-69. OpenChat: Advancing Open-source Language Models with Mixed-Quality Data [[Paper](https://arxiv.org/abs/2309.11235)]
-70. Competing charge-density wave instabilities in the kagome metal ScV_6Sn_6 [[Paper](https://arxiv.org/abs/2304.08197)]
-71. BK-SDM: A Lightweight, Fast, and Cheap Version of Stable Diffusion [[Paper](https://arxiv.org/abs/2305.15798)]
-72. Optical and soft X-ray light-curve analysis during the 2022 eruption of U Scorpii: structural changes in the accretion disk [[Paper](https://arxiv.org/abs/2402.06347)]
-73. DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model [[Paper](https://arxiv.org/abs/2405.04434)]
-74. Baichuan 2: Open Large-scale Language Models [[Paper](https://arxiv.org/abs/2309.10305)]
-75. Yi: Open Foundation Models by 01.AI [[Paper](https://arxiv.org/abs/2403.04652)]
-76. GLM: General Language Model Pretraining with Autoregressive Blank Infilling [[Paper](https://arxiv.org/abs/2103.10360)]
-77. Gemini: A Family of Highly Capable Multimodal Models [[Paper](https://arxiv.org/abs/2312.11805)]
-78. A Generalist Agent [[Paper](https://arxiv.org/abs/2205.06175)]
-79. RT-1: Robotics Transformer for Real-World Control at Scale [[Paper](https://arxiv.org/abs/2212.06817)]
-80. PaLM-E: An Embodied Multimodal Language Model [[Paper](https://arxiv.org/abs/2303.03378)]
-81. Segment Anything [[Paper](https://arxiv.org/abs/2304.02643)]
-82. DINOv2: Learning Robust Visual Features without Supervision [[Paper](https://arxiv.org/abs/2304.07193)]
-83. LLaMA-Adapter: Efficient Fine-tuning of Language Models with Zero-init Attention [[Paper](https://arxiv.org/abs/2303.16199)]
-84. Llama 2: Open Foundation and Fine-Tuned Chat Models [[Paper](https://arxiv.org/abs/2307.09288)]
-85. Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone [[Paper](https://arxiv.org/abs/2404.14219)]
-86. OLMo: Accelerating the Science of Language Models [[Paper](https://arxiv.org/abs/2402.00838)]
-87. On keen bridge splittings of links [[Paper](https://arxiv.org/abs/2401.09662)]
-88. MobileVLM : A Fast, Strong and Open Vision Language Assistant for Mobile Devices [[Paper](https://arxiv.org/abs/2312.16886)]
-89. Gemma: Open Models Based on Gemini Research and Technology [[Paper](https://arxiv.org/abs/2403.08295)]
+The repository originally contained a broad list of LLM resources. The current version replaces that list with the literature set actually used in the revised manuscript and documents how the set was assembled.
 
+> **Snapshot status:** search executed on 4 August 2026; manuscript-level citation audit synchronized on 10 August 2026; README updated on 12 August 2026.
 
+## Scope
 
-#### Closed-source Models
+We use **H-AI** for systems in which human cognitive input and AI computation are structurally coupled to accomplish a task. **LLM-enabled H-AI** is the subset in which a large language model or multimodal foundation model supports interaction, reasoning, retrieval, or content generation.
 
-1. GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding [[Paper](http://arxiv.org/abs/2006.16668v1)]
-2. LaMDA: Language Models for Dialog Applications [[Paper](https://arxiv.org/abs/2201.08239)]
-3. What Changes Can Large-scale Language Models Bring? Intensive Study on HyperCLOVA: Billions-scale Korean Generative Pretrained Transformers [[Paper](https://arxiv.org/abs/2109.04650)]
-4. Evaluating Large Language Models Trained on Code [[Paper](https://arxiv.org/abs/2107.03374)]
-5. ERNIE 3.0: Large-scale Knowledge Enhanced Pre-training for Language Understanding and Generation [[Paper](https://arxiv.org/abs/2107.02137)]
-6. Jurassic-1: Technical details and evaluation [[Paper](https://assets.website-files.com/60fd4503684b466578c0d307/61138924626a6981ee09caf6_jurassic_tech_paper.pdf)]
-7. Finetuned Language Models Are Zero-Shot Learners" [[Paper](https://arxiv.org/abs/2109.01652)]
-8. Using DeepSpeed and Megatron to Train Megatron-Turing NLG 530B, A Large-Scale Generative Language Model [[Paper](https://arxiv.org/abs/2201.11990)]
-9. A General Language Assistant as a Laboratory for Alignment [[Paper](https://arxiv.org/abs/2112.00861)]
-10. WebGPT: Browser-assisted question-answering with human feedback [[Paper](https://arxiv.org/abs/2112.09332)]
-11. Scaling Language Models: Methods, Analysis & Insights from Training Gopher [[Paper](http://arxiv.org/abs/2112.11446v2)]
-12. ERNIE 3.0 Titan: Exploring Larger-scale Knowledge Enhanced Pre-training for Language Understanding and Generation [[Paper](https://arxiv.org/abs/2112.12731)]
-13. GLaM: Efficient Scaling of Language Models with Mixture-of-Experts [[Paper](https://arxiv.org/abs/2112.06905)]
-14. Training language models to follow instructions with human feedback. [[Paper](http://arxiv.org/abs/2203.02155v1)]
-15. Competition-Level Code Generation with AlphaCode [[Paper](http://arxiv.org/abs/2203.07814v1)]
-16. Training Compute-Optimal Large Language Models [[Paper](https://arxiv.org/abs/2203.15556)]
-17. AlexaTM 20B: Few-Shot Learning Using a Large-Scale Multilingual Seq2Seq Model [[Paper](https://arxiv.org/abs/2208.01448)]
-18. Improving alignment of dialogue agents via targeted human judgements [[Paper](http://arxiv.org/abs/2209.14375v1)]
-19. WeLM: A Well-Read Pre-trained Language Model for Chinese [[Paper](https://arxiv.org/abs/2209.10372)]
-20. Improving language models by retrieving from trillions of tokens [[Paper](https://arxiv.org/abs/2112.04426)]
-21. Roles of laser ellipticity in attoclock [[Paper](https://arxiv.org/abs/2212.09886)]
-22. Solving Quantitative Reasoning Problems with Language Models [[Paper](https://arxiv.org/abs/2206.14858)]
-23. AlexaTM 20B: Few-Shot Learning Using a Large-Scale Multilingual Seq2Seq Model [[Paper](https://arxiv.org/abs/2208.01448)]
-24. PanGu-α: Large-scale Autoregressive Pretrained Chinese Language Models with Auto-parallel Computation [[Paper](https://arxiv.org/abs/2104.12369)]
-25. WeLM: A Well-Read Pre-trained Language Model for Chinese [[Paper](https://arxiv.org/abs/2209.10372)]
-26. BloombergGPT: A Large Language Model for Finance [[Paper](https://arxiv.org/abs/2303.17564)]
-27. Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding [[Paper](https://arxiv.org/abs/2205.11487)]
-28. Scaling Autoregressive Models for Content-Rich Text-to-Image Generation [[Paper](https://arxiv.org/abs/2206.10789)]
-29. Make-A-Video: Text-to-Video Generation without Text-Video Data [[Paper](https://arxiv.org/abs/2209.14792)]
+The review focuses on five connected areas:
 
+1. frameworks and theoretical foundations;
+2. human–AI interaction and system design;
+3. evaluation, trust, reliability, and governance;
+4. applications, especially healthcare and scientific research;
+5. deployment, infrastructure, latency, privacy, and scalability.
 
+The work is a **structured scoping review and framework synthesis**, not a formal systematic review or meta-analysis.
 
-#### Commonly Used Corpora
+## PCTS-AI at a glance
 
-1. Aligning Books and Movies: Towards Story-like Visual Explanations by Watching Movies and Reading Books [[Paper](http://arxiv.org/abs/1506.06724v1)] [[Source](https://huggingface.co/datasets/bookcorpus)]
-2. Guntenburg [[Source](https://www.gutenberg.org/)]
-3. CommonCrawl [[Source](https://commoncrawl.org/)]
-4. Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer [[Paper](http://arxiv.org/abs/1910.10683v3)] [[Source](https://www.tensorflow.org/datasets/catalog/c4)]
-5. A Simple Method for Commonsense Reasoning [[Paper](http://arxiv.org/abs/1806.02847v2)] [[Source](https://huggingface.co/datasets/spacemanidol/cc-stories)]
-6. RoBERTa: A Robustly Optimized BERT Pretraining Approach [[Paper](http://arxiv.org/abs/1907.11692v1)] [[Source](https://huggingface.co/datasets/cc_news)]
-7. Defending Against Neural Fake News [[Paper](http://arxiv.org/abs/1905.12616v3)] [[Source](https://github.com/rowanz/grover/tree/master/realnews)]
-8. OpenWebText [[Source](https://skylion007.github.io/OpenWebTextCorpus/)]
-9. The Pushshift Reddit Dataset [[Paper](http://arxiv.org/abs/2001.08435v1)] [[Source](https://files.pushshift.io/reddit/)]
-10. Wikipedia [[Source](https://dumps.wikimedia.org/)]
-11. BigQuery [[Source](https://cloud.google.com/bigquery/public-data?hl=zh-cn)]
-12. The Pile: An 800GB Dataset of Diverse Text for Language Modeling [[Paper](http://arxiv.org/abs/2101.00027v1)] [[Source](https://pile.eleuther.ai/)]
-13. The BigScience ROOTS Corpus: A 1.6TB Composite Multilingual Dataset [[paper](https://arxiv.org/abs/2303.03915)]
-14. FunNLP [[Source](https://github.com/fighting41love/funNLP)]
-15. MNBVC [[Source](https://github.com/esbatmop/MNBVC)]
-16. DataX [[Source](https://github.com/alibaba/DataX)]
-17. Awesome-Domain-LLM [[Source](https://github.com/luban-agi/Awesome-Domain-LLM)]
-18. AGIEval A Human-Centric Benchmark for Evaluating Foundation Models [[Paper](https://arxiv.org/pdf/2304.06364)] [[Source](https://github.com/ruixiangcui/AGIEval?tab=readme-ov-file)]
-19. PromptCBLUE [[Source](https://github.com/michael-wzhu/PromptCBLUE)]
-20. A LARGE LANGUAGE MODEL FOR IT OPERATIONSS [[Paper](https://arxiv.org/pdf/2309.09298)] [[Source](https://github.com/HC-Guo/Owl?tab=readme-ov-file)]
+| Space | Role in H-AI | Representative concerns |
+|---|---|---|
+| Physical Space | Embodied and multimodal interaction between users and systems | interaction latency, modality switching, AR/VR, speech, gesture, gaze, haptics |
+| Cyber Space | Communication, computing, data, and security substrate | end-to-end latency, data integrity, privacy boundaries, edge/cloud coordination |
+| Thinking Space | Cognitive support while preserving human judgment and decision authority | hallucination, uncertainty, retrieval, memory, override, calibration |
+| Social Space | Coordination among people and AI agents | role clarity, trust calibration, handover, accountability, coordination overhead |
 
+PCTS-AI treats these spaces as coupled parts of one system rather than independent modules. The manuscript links the decomposition to runtime interfaces, candidate metrics, staged evaluation, and domain-specific profiles.
 
+## Search strategy
 
-#### Library Resource
+### Time scope
 
-1. verl: Volcano Engine Reinforcement Learning for LLMs [[Source](https://github.com/volcengine/verl?tab=readme-ov-file)]
-2. LlamaFactory: Unified Efficient Fine-Tuning of 100+ Language Models [[Paper](http://arxiv.org/abs/2403.13372)] [[Source](https://github.com/hiyouga/LLaMA-Factory)]
-3. Transformers: State-of-the-Art Natural Language Processing [[Paper](https://arxiv.org/abs/1910.03771)] [[Source](https://huggingface.co/)]
-4. Deepspeed: System optimizations enable training deep learning models with over 100 billion parameters [[Paper](https://dl.acm.org/doi/10.1145/3394486.3406703)] [[Source](https://github.com/microsoft/DeepSpeed)]
-5. Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism [[Paper](https://arxiv.org/abs/1909.08053)] [[Source](https://github.com/NVIDIA/Megatron-LM)]
-6. JAX [[Source](https://github.com/google/jax)]
-7. Colossal-AI: A Unified Deep Learning System For Large-Scale Parallel Training [[Paper](http://arxiv.org/abs/2110.14883v2)] [[Source](https://github.com/hpcaitech/ColossalAI)]
-8. BMTrain [[Source](https://github.com/OpenBMB/BMTrain)]
-9. FastMoE: A Fast Mixture-of-Expert Training System [[Paper](https://arxiv.org/abs/2103.13262)] [[Source](https://github.com/laekov/fastmoe)]
+- **Core LLM-enabled literature:** 1 January 2019 to 31 July 2026.
+- **Framework and foundational literature:** handled in a separate track without a uniform starting year.
+- **Search execution date:** 4 August 2026.
 
-#### Deep Learning Frameworks
+### Discovery sources
 
-1. PyTorch: An Imperative Style, High-Performance Deep Learning Library [[Paper](https://arxiv.org/abs/1912.01703)] [[Source](https://pytorch.org/)]
-2. TensorFlow: A system for large-scale machine learning [[Paper](https://arxiv.org/abs/1605.08695)] [[Source](https://www.tensorflow.org/)] 
-3. PaddlePaddle: An Open-Source Deep Learning Platform from Industrial Practice [[Paper](http://www.jfdc.cnic.cn/EN/abstract/abstract2.shtml)] [[Source](https://github.com/PaddlePaddle/Paddle)] 
-4. Huawei MindSpore AI Development Framework [[Paper](https://link.springer.com/chapter/10.1007/978-981-19-2879-6_5)] [[Source](https://github.com/mindspore-ai/mindspore)] 
+| Source | Role | Query coverage |
+|---|---|---:|
+| OpenAlex | Cross-disciplinary coverage and record discovery | 7 core queries |
+| PubMed | Healthcare, clinical, and human-centered applications | 27 queries |
+| arXiv | Computer science, LLM, agent, and interaction literature | 27 queries |
+| Crossref | Supplementary discovery and DOI/metadata checking | 27 queries |
 
+All **88 planned query–source combinations** completed successfully. Failed or rate-limited attempts were preserved separately during the audit but were not counted as successful retrievals.
 
-### Pre-training
-#### Data Collection
+### Keyword blocks
 
-1. The BigScience ROOTS Corpus: A 1.6TB Composite Multilingual Dataset [[paper](https://arxiv.org/abs/2303.03915)]
-2. Deduplicating Training Data Makes Language Models Better [[paper](https://arxiv.org/abs/2107.06499)]
-3. Deduplicating Training Data Mitigates Privacy Risks in Language Models [[paper](https://arxiv.org/abs/2202.06539)]
-4. Scaling Laws and Interpretability of Learning from Repeated Data [[paper](https://arxiv.org/abs/2205.10487)]
-5. A Pretrainer's Guide to Training Data: Measuring the Effects of Data Age, Domain Coverage, Quality, & Toxicity [[paper](https://arxiv.org/abs/2305.13169)]
-6. Finetuned Language Models are Zero-Shot Learners [[Paper](https://arxiv.org/abs/2109.01652)]
-7. ProsocialDialog: A Prosocial Backbone for Conversational Agents [[Paper](https://arxiv.org/abs/2205.12688)]
-8. WebGPT: Browser-assisted question-answering with human feedback [[Paper](https://arxiv.org/abs/2112.09332)]
-9. GPT4All: Training an Assistant-style Chatbot with Large Scale Data Distillation from GPT-3.5-Turbo [[Paper](http://static.nomic.ai.s3.amazonaws.com/gpt4all/2023_GPT4All_Technical_Report.pdf)]
+- **Model terms:** “large language model,” “LLM,” “foundation model,” “generative AI,” and “multimodal large language model.”
+- **Human-system terms:** “human-AI,” “human-machine,” “hybrid intelligence,” “augmented intelligence,” “human-in-the-loop,” “human-centered AI,” and “human-AI teaming.”
+- **Task and evaluation terms:** collaboration, interaction, coordination, decision support, cognitive augmentation, trust calibration, multi-agent, framework, architecture, evaluation, metric, healthcare, scientific discovery, and safety-critical.
 
+Core queries combined model and human-system terms, with task or evaluation terms where appropriate. Framework queries combined hybrid-intelligence, human-centered-AI, or human-AI-teaming terms with framework and evaluation concepts. Exact-title and DOI retrieval was also used during claim-level citation checks when broad queries did not recover a known relevant record.
 
+## Review workflow
 
-#### Architecture
+```mermaid
+flowchart TD
+    A["88 successful query-source combinations"] --> B["19,810 normalized record occurrences"]
+    B --> C["10,157 phrase- and date-eligible occurrences"]
+    C --> D["5,559 unique records after DOI/title deduplication"]
+    D --> E["Deterministic title-and-abstract screening"]
+    E --> F["3,490 records advanced to thematic clustering"]
+    E --> G["2,069 records closed as exclusions"]
+    F --> H["90 representative body-citation candidates"]
+    H --> I["Independent assessment by two human research assistants"]
+    I --> J["Author adjudication of 13 disagreements"]
+    J --> K["79 references retained in the revised manuscript"]
+    J --> L["11 candidates not retained"]
+```
 
-##### Mainstream Architectures
+### Exact counts and interpretation
 
-1. Language Models are Few-Shot Learners [[paper](http://arxiv.org/abs/2005.14165)]
-2. OPT: Open Pre-trained Transformer Language Models [[paper](http://arxiv.org/abs/2205.01068)]
-3. BLOOM: A 176B-Parameter Open-Access Multilingual Language Model [[paper](http://arxiv.org/abs/2211.05100)]
-4. Training Compute-Optimal Large Language Models [[paper](http://arxiv.org/abs/2203.15556)]
-5. Scaling Language Models: Methods, Analysis & Insights from Training Gopher [[paper](http://arxiv.org/abs/2112.11446)]
-6. Galactica: A Large Language Model for Science [[paper](http://arxiv.org/abs/2211.09085)]
-7. PaLM: Scaling Language Modeling with Pathways [[paper](http://arxiv.org/abs/2204.02311)]
-8. Jurassic-1: Technical Details and Evaluation [[paper](https://uploads-ssl.webflow.com/60fd4503684b466578c0d307/61138924626a6981ee09caf6_jurassic_tech_paper.pdf)]
-9. LaMDA: Language Models for Dialog Applications [[paper](http://arxiv.org/abs/2201.08239)]
-10. GLM-130B: An Open Bilingual Pre-trained Model [[paper](http://arxiv.org/abs/2210.02414)]
-11. GLM: General Language Model Pretraining with Autoregressive Blank Infilling [[paper](http://arxiv.org/abs/2103.10360)]
-12. Transcending Scaling Laws with 0.1% Extra Compute [[paper](http://arxiv.org/abs/2210.11399)]
-13. Switch Transformers: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity [[paper](http://arxiv.org/abs/2101.03961)]
-14. Unified Scaling Laws for Routed Language Models [[paper](http://arxiv.org/abs/2202.01169)]
-15. Pretraining Without Attention [[paper](http://arxiv.org/abs/2212.10544)]
-16. Efficiently Modeling Long Sequences with Structured State Spaces [[paper](http://arxiv.org/abs/2111.00396)]
-17. Long Range Language Modeling via Gated State Spaces [[paper](http://arxiv.org/abs/2206.13947)]
-18. Hungry hungry hippos: Towards Language Modeling with State Space Models [[paper](https://arxiv.org/abs/2212.14052)]
+| Stage | Count | Interpretation |
+|---|---:|---|
+| Normalized record occurrences | 19,810 | Combined source-level retrievals before deduplication |
+| Phrase- and date-eligible occurrences | 10,157 | Records retained after local phrase/date validation |
+| Unique records | 5,559 | DOI- and title-deduplicated candidate pool |
+| Potential inclusions | 3,490 | Records advanced by deterministic title/abstract rules |
+| Boundary records | 1,510 | Records lacking enough explicit title/abstract evidence |
+| Initial exclusions | 559 | Records failing the deterministic scope rules |
+| Automated-stage exclusions | 2,069 | Boundary records plus initial exclusions |
+| Representative citation candidates | 90 | A prespecified manuscript-citation quota, not a corpus inclusion count |
+| Final manuscript references | 79 | References retained and cited after citation-fit review |
+| Candidates not retained | 11 | Records removed after citation-fit review |
 
+## Human assessment and adjudication
 
+Two human research assistants independently assessed the same 90 citation candidates using separate worksheets.
 
-##### Detailed Configuration
+| Measure | Result |
+|---|---:|
+| Identical decisions | 77/90 |
+| Raw agreement | 85.6% |
+| Cohen’s κ | 0.235 |
+| Joint retentions | 74 |
+| Joint exclusions | 3 |
+| Disagreements adjudicated by the authors | 13 |
+| Final retentions after adjudication and manuscript cross-check | 79 |
 
-1. Root Mean Square Layer Normalization [[paper](http://arxiv.org/abs/1910.07467)]
-2. DeepNet: Scaling Transformers to 1,000 Layers [[paper](http://arxiv.org/abs/2203.00555)]
-3. CogView: Mastering Text-to-Image Generation via Transformers [[paper](https://arxiv.org/abs/2105.13290)]
-4. Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer [[paper](https://arxiv.org/abs/1910.10683)]
-5. Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation [[paper](http://arxiv.org/abs/2108.12409)]
-6. RoFormer: Enhanced Transformer with Rotary Position Embedding [[paper](http://arxiv.org/abs/2104.09864)]
-7. A Length-Extrapolatable Transformer [[paper](https://arxiv.org/abs/2212.10554)]
-8. Fast Transformer Decoding: One Write-Head is All You Need [[paper](https://arxiv.org/abs/1911.02150)]
-9. FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness [[paper](https://arxiv.org/abs/2205.14135)]
-10. vLLM: Easy, Fast, and Cheap LLM Serving with PagedAttention [[Source](https://vllm.ai/)]
-11. What Language Model Architecture and Pretraining Objective Work Best for Zero-Shot Generalization [[paper](http://arxiv.org/abs/2204.05832)]
-12. What Language Model to Train if You Have One Million GPU Hours [[paper](http://arxiv.org/abs/2210.15424)]
-13. Examining Scaling and Transfer of Language Model Architectures for Machine Translation [[paper](http://arxiv.org/abs/2202.00528)]
-14. Scaling Laws vs Model Architectures: How does Inductive Bias Influence Scaling [[paper](http://arxiv.org/abs/2207.10551)]
-15. Do Transformer Modifications Transfer Across Implementations and Applications [[paper](http://arxiv.org/abs/2102.11972)]
-16. Adaptive Attention Span in Transformers [[Paper](https://arxiv.org/abs/1905.07799)]
-17. Longformer: The Long-Document Transformer [[Paper](https://arxiv.org/abs/2004.05150)]
-18. Reformer: The Efficient Transformer [[Paper](https://arxiv.org/abs/2001.04451)]
-19. Linformer: Self-Attention with Linear Complexity [[Paper](https://arxiv.org/abs/2006.04768)]
-20. Efficient Transformers: A Survey [[Paper](https://arxiv.org/abs/2009.06732)]
-21. Blockwise Parallel Decoding for Deep Autoregressive Models [[Paper](https://arxiv.org/abs/1811.03115)]
-22. Train Large, Then Compress: Rethinking Model Size for Efficient Training and Inference of Transformers [[Paper](https://arxiv.org/abs/2002.11794)]
-23. Memory-Efficient Adaptive Optimization [[Paper](https://arxiv.org/abs/1901.11150)]
+Both assessors retained most candidates (80/90 and 81/90). This class imbalance depresses Cohen’s κ, so the manuscript reports κ together with raw agreement and the 2 × 2 decision counts.
 
+## Final evidence map
 
-#### Training Algorithms
+The 79 retained references are assigned a primary theme for navigation. Many papers contribute to more than one theme.
 
-1. Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism [[paper](http://arxiv.org/abs/1909.08053)]
-2. An Efficient 2D Method for Training Super-Large Deep Learning Models [[paper](http://arxiv.org/abs/2104.05343)]
-3. Tesseract: Parallelize the Tensor Parallelism Efficiently [[paper](http://arxiv.org/abs/2105.14500)]
-4. Maximizing Parallelism in Distributed Training for Huge Neural Networks [[paper](http://arxiv.org/abs/2105.14450)]
-5. GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism [[paper](http://arxiv.org/abs/1811.06965)]
-6. PipeDream: Fast and Efficient Pipeline Parallel DNN Training [[paper](http://arxiv.org/abs/1806.03377)]
-7. ZeRO: Memory Optimizations Toward Training Trillion Parameter Models [[paper](http://arxiv.org/abs/1910.02054)]
-8. ZeRO-Offload: Democratizing Billion-Scale Model Training [[paper](http://arxiv.org/abs/2101.06840)]
-9. Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM [[Paper](https://arxiv.org/abs/2104.04473)]
-10. Cooperative Observation of Targets moving over a Planar Graph with Prediction of Positions [[Paper](https://arxiv.org/abs/2002.05294)]
-11. Line-of-sight effects in strong gravitational lensing [[Paper](https://arxiv.org/abs/2104.08883)]
-12. Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning [[Paper](https://arxiv.org/abs/2201.12023)]
-13. MTGLS: Multi-Task Gaze Estimation with Limited Supervision [[Paper](https://arxiv.org/abs/2110.12100)]
-14. Uncovering In-DRAM RowHammer Protection Mechanisms: A New Methodology, Custom RowHammer Patterns, and Implications [[Paper](https://arxiv.org/abs/2110.10603)]
-15. Colossal-AI: A Unified Deep Learning System For Large-Scale Parallel Training [[Paper](https://arxiv.org/abs/2110.14883)]
-16. Cross-Iteration Batch Normalization [[Paper](https://arxiv.org/abs/2002.05712)]
-17. OneFlow: Redesign the Distributed Deep Learning Framework from Scratch [[Paper](https://arxiv.org/abs/2110.15032)]
-18. Highly Scalable Deep Learning Training System with Mixed-Precision: Training ImageNet in Four Minutes [[Paper](https://arxiv.org/abs/1807.11205)]
+| Primary theme | References |
+|---|---:|
+| Framework and foundations | 13 |
+| Interaction and design | 9 |
+| Evaluation, trust, and reliability | 6 |
+| Applications | 47 |
+| Deployment and infrastructure | 4 |
+| **Total** | **79** |
 
+Citation-fit assessment classified **48 references as high fit** and **31 as conditional fit**. Provenance checking matched all **79/79 references** to the 5,559-record search pool. Their selection routes were:
 
+- 65 references carried forward from the manuscript and reconciled with the search pool;
+- 10 references added through representative thematic selection;
+- 4 references retained through the gold-standard route.
 
-#### Pre-training on Code
+## Curated reference collection
 
-##### LLMs for Program Synthesis
+The entries below are the 79 references cited in the revised manuscript. The five groups are navigation labels, not mutually exclusive scientific categories. The BibTeX key is shown after each entry so that readers can map the list to the manuscript.
 
-1. Evaluating Large Language Models Trained on Code [[paper](http://arxiv.org/abs/2107.03374)]
-2. Program Synthesis with Large Language Models [[paper](http://arxiv.org/abs/2108.07732)]
-3. Show Your Work: Scratchpads for Intermediate Computation with Language Models [[paper](http://arxiv.org/abs/2112.00114)]
-4. A Systematic Evaluation of Large Language Models of Code [[paper](http://arxiv.org/abs/2202.13169)]
-5. Competition-Level Code Generation with AlphaCode [[paper](http://arxiv.org/abs/2203.07814)]
-6. CodeGen: An Open Large Language Model for Code with Multi-Turn Program Synthesis [[paper](http://arxiv.org/abs/2203.13474)]
-7. InCoder: A Generative Model for Code Infilling and Synthesis [[paper](http://arxiv.org/abs/2204.05999)]
-8. CodeT: Code Generation with Generated Tests [[paper](http://arxiv.org/abs/2207.10397)]
-9. StarCoder: may the source be with you! [[paper](https://arxiv.org/abs/2305.06161)]
-10. Language Models of Code are Few-Shot Commonsense Learners [[paper](http://arxiv.org/abs/2210.07128)]
-11. Autoformalization with Large Language Models [[paper](http://arxiv.org/abs/2205.12615)]
-12. CodeT5: Identifier-aware Unified Pre-trained Encoder-Decoder Models for Code Understanding and Generation [[Paper](https://arxiv.org/abs/2109.00859)]
-13. CodeRL: Mastering Code Generation through Pretrained Models and Deep Reinforcement Learning [[Paper](https://arxiv.org/abs/2207.01780)]
-14. Driven-dissipative quantum battery with nonequilibrium reservoirs [[Paper](https://arxiv.org/abs/2210.08775)]
+<details>
+<summary><strong>Framework and foundations (13)</strong></summary>
 
+- **2025** — Gong, Ruihao and Ding, Yifu and Wang, Zining and Lv, Chengtao and Zheng, Xingyu and Du, Jinyang and Yong, Yang and Gu, Shiqiao and Qin, Haotong and Guo, Jinyang and others. “A survey of low-bit large language models: Basics, systems, and algorithms.” *Neural networks*. `gong2024survey`
+- **2025** — Ping Fan Ke et al.. “[Human-AI Synergy in Survey Development: Implications from Large Language Models in Business and Research](https://doi.org/10.1145/3700597).” *ACM Transactions on Management Information Systems*. `ha_hai02764`
+- **2025** — Kheddar, Hamza. “Transformers and large language models for efficient intrusion detection systems: A comprehensive survey.” *Information Fusion*. `kheddar2025transformers`
+- **2024** — Wang, Liyuan and Zhang, Xingxing and Su, Hang and Zhu, Jun. “A comprehensive survey of continual learning: Theory, method and application.” *IEEE Transactions on Pattern Analysis and Machine Intelligence*. `wang2024comprehensive`
+- **2024** — Agrawal, Garima and Kumarage, Tharindu and Alghamdi, Zeyad and Liu, Huan. “Can knowledge graphs reduce hallucinations in llms?: A survey.” *Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)*. `agrawal2023can`
+- **2024** — Li, Zhuoyan and Lu, Zhuoran and Yin, Ming. “Decoding ai’s nudge: A unified framework to predict human behavior in ai-assisted decision making.” *Proceedings of the AAAI Conference on Artificial Intelligence*. `li2024decoding`
+- **2023** — Wayne Xin Zhao and Kun Zhou and Junyi Li and Tianyi Tang and Xiaolei Wang and Yupeng Hou and Yingqian Min and Beichen Zhang and Junjie Zhang and Zican Dong and Yifan Du and Chen Yang and Yushuo Chen and Zhipeng Chen and Jinhao Jiang and Ruiyang Ren and Yifan Li and Xinyu Tang and Zikang Liu and Peiyu Liu and Jian{-}Yun Nie and Ji{-}Rong Wen. “[A Survey of Large Language Models](https://doi.org/10.48550/arxiv.2303.18223).” *CoRR*. `zhao2023survey`
+- **2023** — Hai, Rihan and Koutras, Christos and Quix, Christoph and Jarke, Matthias. “Data lakes: A survey of functions and systems.” *IEEE Transactions on Knowledge and Data Engineering*. `hai2023data`
+- **2023** — Sreedharan, Sarath. “Human-aware AI—A foundational framework for human--AI interaction.” *AI Magazine*. `sreedharan2023human`
+- **2023** — Yu, Junliang and Yin, Hongzhi and Xia, Xin and Chen, Tong and Li, Jundong and Huang, Zi. “Self-supervised learning for recommender systems: A survey.” *IEEE Transactions on Knowledge and Data Engineering*. `yu2023self`
+- **2023** — Huang, Jie and Chang, Kevin Chen-Chuan. “Towards reasoning in large language models: A survey.” *Findings of the association for computational linguistics: ACL 2023*. `huang2022towards`
+- **2022** — Shi, Feifei and Zhou, Fang and Liu, Hong and Chen, Liming and Ning, Huansheng. “Survey and tutorial on hybrid human-artificial intelligence.” *Tsinghua Science and Technology*. `shi2022survey`
+- **2020** — Zeynep Akata et al.. “[A Research Agenda for Hybrid Intelligence: Augmenting Human Intellect With Collaborative, Adaptive, Responsible, and Explainable Artificial Intelligence](https://doi.org/10.1109/mc.2020.2996587).” *Computer*. `ha_hai00202`
 
+</details>
 
-### Adaptation Tuning
+<details>
+<summary><strong>Interaction and design (9)</strong></summary>
 
+- **2026** — Andrea Caridi et al.. “[AI-Assisted Value Investing: A Human-in-the-Loop Framework for Prompt-Guided Financial Analysis and Decision Support](https://doi.org/10.3390/electronics15061155).” *Electronics*. `ha_hai00456`
+- **2026** — Pullaiah Babu Alla. “[Augmenting Intelligent Process Automation through Generative AI for Human-in-the-Loop Decision Systems](https://doi.org/10.1016/j.dte.2025.100071).” *Digital Engineering*. `ha_hai00822`
+- **2024** — Zhou, Tong and Chen, Yubo and Liu, Kang and Zhao, Jun. “Cogmg: Collaborative augmentation between large language model and knowledge graph.” *Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 3: System Demonstrations)*. `zhou2024cogmg`
+- **2024** — Yang, Diyi and Wu, Sherry Tongshuang and Hearst, Marti A. “Human-AI interaction in the age of LLMs.” *Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 5: Tutorial Abstracts)*. `yang2024human`
+- **2024** — Sharma, Ashish and Rao, Sudha and Brockett, Chris and Malhotra, Akanksha and Jojic, Nebojsa and Dolan, William B. “Investigating agency of llms in human-ai collaboration tasks.” *Proceedings of the 18th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)*. `sharma2023investigating`
+- **2024** — Yan, Haoqiu and Zhu, Yongxin and Zheng, Kai and Liu, Bing and Cao, Haoyu and Jiang, Deqiang and Xu, Linli. “Talk with human-like agents: Empathetic dialogue through perceptible acoustic reception and reaction.” *Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)*. `yan2024talk`
+- **2022** — Tongshuang Wu et al.. “[AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts](https://doi.org/10.1145/3491102.3517582).” *CHI Conference on Human Factors in Computing Systems*. `ha_hai00462`
+- **2022** — Wei, Jason and Wang, Xuezhi and Schuurmans, Dale and Bosma, Maarten and Xia, Fei and Chi, Ed and Le, Quoc V and Zhou, Denny and others. “Chain-of-thought prompting elicits reasoning in large language models.” *Advances in neural information processing systems*. `wei2022chain`
+- **2022** — Yuntao Bai and Saurav Kadavath and Sandipan Kundu and Amanda Askell and Jackson Kernion and Andy Jones and Anna Chen and Anna Goldie and Azalia Mirhoseini and Cameron McKinnon and Carol Chen and Catherine Olsson and Christopher Olah and Danny Hernandez and Dawn Drain and Deep Ganguli and Dustin Li and Eli Tran{-}Johnson and Ethan Perez and Jamie Kerr and Jared Mueller and Jeffrey Ladish and Joshua Landau and Kamal Ndousse and Kamile Lukosiute and Liane Lovitt and Michael Sellitto and Nelson Elhage and Nicholas Schiefer and Noem{\\'{\\i}} Mercado and Nova DasSarma and Robert Lasenby and Robin Larson and Sam Ringer and Scott Johnston and Shauna Kravec and Sheer El Showk and Stanislav Fort and Tamera Lanham and Timothy Telleen{-}Lawton and Tom Conerly and Tom Henighan and Tristan Hume and Samuel R. Bowman and Zac Hatfield{-}Dodds and Ben Mann and Dario Amodei and Nicholas Joseph and Sam McCandlish and Tom Brown and Jared Kaplan. “[Constitutional {AI:} Harmlessness from {AI} Feedback](https://doi.org/10.48550/arxiv.2212.08073).” *CoRR*. `bai2022constitutional`
 
-1. Multi-Task Deep Neural Networks for Natural Language Understanding [[Paper](https://arxiv.org/abs/1901.11504)]
-2. Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer [[Paper](https://arxiv.org/abs/1910.10683)] 
-3. Muppet: Massive Multi-task Representations with Pre-Finetuning [[Paper](https://arxiv.org/abs/2101.11038)]
-4. Cross-Task Generalization via Natural Language Crowdsourcing Instructions [[Paper](https://arxiv.org/abs/2104.08773)] 
-5. Finetuned Language Models Are Zero-Shot Learners [[Paper](https://arxiv.org/abs/2109.01652)]
-6. Multitask Prompted Training Enables Zero-Shot Task Generalization [[Paper](https://arxiv.org/abs/2110.08207)] 
-7. PromptSource: An Integrated Development Environment and Repository for Natural Language Prompts [[Paper](https://arxiv.org/abs/2202.01279)] 
-8. Training language models to follow instructions with human feedback [[Paper](https://arxiv.org/abs/2203.02155)]
-9. Super-NaturalInstructions: Generalization via Declarative Instructions on 1600+ NLP Tasks [[Paper](https://arxiv.org/abs/2204.07705)]
-10. MVP: Multi-task Supervised Pre-training for Natural Language Generation" [[Paper](https://arxiv.org/abs/2206.12131)] 
-11. Crosslingual Generalization through Multitask Finetuning [[Paper](https://arxiv.org/abs/2211.01786)]
-12. Scaling Instruction-Finetuned Language Models [[Paper](https://arxiv.org/abs/2210.11416)]
-13. Unnatural Instructions: Tuning Language Models with (Almost) No Human Labor [[Paper](https://arxiv.org/abs/2212.09689)] 
-14. Self-Instruct: Aligning Language Model with Self Generated Instructions[[Paper](https://arxiv.org/abs/2212.10560)]
-15. OPT-IML: Scaling Language Model Instruction Meta Learning through the Lens of Generalization [[Paper](https://arxiv.org/abs/2212.12017)]
-16. The Flan Collection: Designing Data and Methods for Effective Instruction Tuning [[Paper](https://arxiv.org/abs/2301.13688)] 
-17. Is Prompt All You Need No. A Comprehensive and Broader View of Instruction Learning [[Paper](https://arxiv.org/abs/2303.10475)]
-18. Maybe Only 0.5% Data is Needed: A Preliminary Exploration of Low Training Data Instruction Tuning [[Paper](https://arxiv.org/abs/2305.09246)]
-19. LIMA: Less Is More for Alignment [[Paper](https://arxiv.org/abs/2305.11206)]
-20. TAMER: Training an Agent Manually via Evaluative Reinforcement [[Paper](https://www.cs.utexas.edu/~bradknox/papers/icdl08-knox.pdf)]
-21. Interactive Learning from Policy-Dependent Human Feedback [[Paper](https://arxiv.org/abs/1701.06049)]
-22. Deep Reinforcement Learning from Human Preferences [[Paper](https://arxiv.org/abs/1706.03741)]
-23. Deep TAMER: Interactive Agent Shaping in High-Dimensional State Spaces [[Paper](https://arxiv.org/abs/1709.10163)]
-24. Fine-Tuning Language Models from Human Preferences [[Paper](https://arxiv.org/abs/1909.08593)]
-25. Learning to summarize from human feedback [[Paper](https://arxiv.org/abs/2009.01325)]
-26. Alignment of Language Agents [[Paper](https://arxiv.org/abs/2103.14659)]
-27. Recursively Summarizing Books with Human Feedback [[Paper](https://arxiv.org/abs/2109.10862)]
-28. A General Language Assistant as a Laboratory for Alignment [[Paper](https://arxiv.org/abs/2112.00861)]
-29. WebGPT: Browser-assisted question-answering with human feedback [[Paper](https://arxiv.org/abs/2112.09332)]
-30. Training language models to follow instructions with human feedback [[Paper](https://arxiv.org/abs/2203.02155)]
-31. Teaching language models to support answers with verified quotes [[Paper](https://arxiv.org/abs/2203.11147)]
-32. Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback [[Paper](https://arxiv.org/abs/2204.05862)]
-33. Dynamic Planning in Open-Ended Dialogue using Reinforcement Learning [[Paper](https://arxiv.org/abs/2208.02294)]
-34. Red Teaming Language Models to Reduce Harms: Methods, Scaling Behaviors, and Lessons Learned [[Paper](https://arxiv.org/abs/2209.07858)]
-35. Improving alignment of dialogue agents via targeted human judgements [[Paper](https://arxiv.org/abs/2209.14375)]
-36. Is Reinforcement Learning (Not) for Natural Language Processing: Benchmarks, Baselines, and Building Blocks for Natural Language Policy Optimization [[Paper](https://arxiv.org/abs/2210.01241)]
-37. Scaling Laws for Reward Model Overoptimization [[Paper](https://arxiv.org/abs/2210.10760)]
-38. The Wisdom of Hindsight Makes Language Models Better Instruction Followers [[Paper](https://arxiv.org/abs/2302.05206)]
-39. RAFT: Reward rAnked FineTuning for Generative Foundation Model Alignment [[Paper](https://arxiv.org/abs/2304.06767)]
-40. Red-Teaming Large Language Models using Chain of Utterances for Safety-Alignment [[Paper](https://arxiv.org/abs/2308.09662)]
-41. Parameter-Efficient Transfer Learning for NLP [[Paper](https://arxiv.org/abs/1902.00751)] 
-42. MAD-X: An Adapter-Based Framework for Multi-Task Cross-Lingual Transfer [[Paper](https://arxiv.org/abs/2005.00052)] 
-43. AUTOPROMPT: Eliciting Knowledge from Language Models with Automatically Generated Prompts [[Paper](https://arxiv.org/abs/2010.15980)]
-44. Prefix-Tuning: Optimizing Continuous Prompts for Generation [[Paper](https://arxiv.org/abs/2101.00190)]
-45. GPT Understands, Too [[Paper](https://arxiv.org/abs/2103.10385)] 
-46. The Power of Scale for Parameter-Efficient Prompt Tuning [[Paper](https://arxiv.org/pdf/2104.08691)]
-47. LoRA: Low-Rank Adaptation of Large Language Models [[Paper](https://arxiv.org/abs/2106.09685)]
-48. Towards a Unified View of Parameter-Efficient Transfer Learning [[Paper](https://arxiv.org/abs/2110.04366)]
-49. P-Tuning v2: Prompt Tuning Can Be Comparable to Fine-tuning Universally Across Scales and Tasks [[Paper](https://arxiv.org/abs/2110.07602)] 
-50. DyLoRA: Parameter-Efficient Tuning of Pre-trained Models using Dynamic Search-Free Low-Rank Adaptation [[Paper](https://arxiv.org/abs/2210.07558)] 
-51. Parameter-efficient fine-tuning of large-scale pre-trained language models [[Paper](https://www.nature.com/articles/s42256-023-00626-4)]
-52. Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning" [[Paper](https://arxiv.org/abs/2303.10512)] 
-53. LLaMA-Adapter: Efficient Fine-tuning of Language Models with Zero-init Attention [[Paper](https://arxiv.org/abs/2303.16199)]
-54. LLM-Adapters: An Adapter Family for Parameter-Efficient Fine-Tuning of Large Language Models [[Paper](https://arxiv.org/abs/2304.01933)]
-55. A Survey of Quantization Methods for Efficient Neural Network Inference [[Paper](https://arxiv.org/abs/2103.13630)]
-56. 8-bit Optimizers via Block-wise Quantization [[Paper](https://arxiv.org/abs/2110.02861)]
-57. Compression of Generative Pre-trained Language Models via Quantization [[Paper](https://arxiv.org/abs/2203.10705)]
-58. ZeroQuant: Efficient and Affordable Post-Training Quantization for Large-Scale Transformers [[Paper](https://arxiv.org/abs/2206.01861)]
-59. LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale [[Paper](https://arxiv.org/abs/2208.07339)]
-60. GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers [[Paper](https://arxiv.org/abs/2210.17323)] 
-61. SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models [[Paper](https://arxiv.org/abs/2211.10438)] 
-62. The case for 4-bit precision: k-bit Inference Scaling Laws [[Paper](https://arxiv.org/abs/2212.09720)]
-63. ZeroQuant-V2: Exploring Post-training Quantization in LLMs from Comprehensive Study to Low Rank Compensation [[Paper](https://arxiv.org/abs/2303.08302)]
-64. QLoRA: Efficient Finetuning of Quantized LLMs [[Paper](https://arxiv.org/abs/2305.14314)] 
-65. LLM-QAT: Data-Free Quantization Aware Training for Large Language Models [[Paper](https://arxiv.org/abs/2305.17888)]
-66. AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration [[Paper](https://arxiv.org/abs/2306.00978)]
+</details>
 
+<details>
+<summary><strong>Evaluation, trust, and reliability (6)</strong></summary>
 
-### In-Context Learning
+- **2026** — Zhu Hai Dong et al.. “[An Experimental Comparison of Three Large Language Models for Mental Health Support with University Students](https://openalex.org/W7155657965).” *OSF Preprints (OSF Preprints)*. `ha_hai00621`
+- **2025** — Xu, Fangzhi and Lin, Qika and Han, Jiawei and Zhao, Tianzhe and Liu, Jun and Cambria, Erik. “Are large language models really good logical reasoners? a comprehensive evaluation and beyond.” *IEEE Transactions on Knowledge and Data Engineering*. `xu2025large`
+- **2025** — Cheonsu Jeong. “[Design and Evaluation Methods for LLM-Based Explainable AI (XAI)-Based Human-AI Collaboration Systems](https://doi.org/10.54364/aaiml.2025.53240).” *Advances in Artificial Intelligence and Machine Learning*. `ha_hai01571`
+- **2024** — Afzaal, Hamza and Alim, Usman. “Evaluating Force-based Haptics for Immersive Tangible Interactions with Surface Visualizations.” *IEEE Transactions on Visualization and Computer Graphics*. `afzaal2024evaluating`
+- **2022** — Ann Yuan et al.. “[Wordcraft: Story Writing With Large Language Models](https://doi.org/10.1145/3490099.3511105).” *27th International Conference on Intelligent User Interfaces*. `ha_hai05480`
+- **2021** — Liu, Jinshan and Park, Jung-Min. ““seeing is not always believing”: Detecting perception error attacks against autonomous vehicles.” *IEEE Transactions on Dependable and Secure Computing*. `liu2021seeing`
 
-1. An Information-theoretic Approach to Prompt Engineering Without Ground Truth Labels [[Paper](https://arxiv.org/abs/2203.11364)]
-2. What Makes Good In-Context Examples for GPT-3? [[Paper](https://arxiv.org/abs/2101.06804)]
-3. Learning to retrieve prompts for in-context learning [[Paper](https://arxiv.org/abs/2112.08633)]
-4. Diverse demonstrations improve in-context compositional generalization [[Paper](https://arxiv.org/abs/2212.06800)]
-5. Demystifying Prompts in Language Models via Perplexity Estimation [[Paper](https://arxiv.org/abs/2212.04037)]
-6. Active Example Selection for In-Context Learning EMNLP 2022. [[Paper](https://arxiv.org/abs/2211.04486)]
-7. Self-adaptive In-context Learning [[Paper](https://arxiv.org/abs/2212.10375)]
-8. Fantastically Ordered Prompts and Where to Find Them: Overcoming Few-Shot Prompt Order Sensitivity [[Paper](https://arxiv.org/abs/2104.08786)]
-9. Structured Prompting: Scaling In-Context Learning to 1,000 Examples [[Paper](https://arxiv.org/abs/2212.06713)]
-10. The Unreliability of Explanations in Few-shot Prompting for Textual Reasoning [[Paper](https://arxiv.org/abs/2205.03401)]
-11. Cross-Task Generalization via Natural Language Crowdsourcing Instructions [[Paper](https://arxiv.org/abs/2104.08773)]
-12. Prompt-Augmented Linear Probing: Scaling Beyond the Limit of Few-shot In-Context Learner [[Paper](https://arxiv.org/abs/2212.10873)]
-13. An Explanation of In-context Learning as Implicit Bayesian Inference [[Paper](https://arxiv.org/abs/2111.02080)]
-14. Calibrate Before Use: Improving Few-Shot Performance of Language Models [[Paper](https://arxiv.org/abs/2102.09690)]
-15. Data distributional properties drive emergent in-context learning in transformers [[Paper](https://arxiv.org/abs/2205.05055)]
-16. In-context Learning and Induction Heads [[Paper](http://arxiv.org/abs/2209.11895)]
-17. On the Effect of Pretraining Corpora on In-context Learning by a Large-scale Language Model [[Paper](https://arxiv.org/abs/2204.13509)]
-18. Rethinking the Role of Demonstrations: What Makes In-Context Learning Work? [[Paper](https://arxiv.org/abs/2202.12837)]
-19. Rethinking the Role of Scale for In-Context Learning: An Interpretability-based Case Study at 66 Billion Scale [[Paper](https://arxiv.org/abs/2212.09095)]
-20. Transformers as algorithms: Generalization and implicit model selection in in-context learning [[Paper](https://arxiv.org/abs/2301.07067)]
-21. Transformers learn in-context by gradient descent [[Paper](https://arxiv.org/abs/2212.07677)]
-22. What learning algorithm is in-context learning? investigations with linear models [[Paper](https://arxiv.org/abs/2211.15661)]
-23. A Survey for In-context Learning [[Paper](https://arxiv.org/abs/2301.00234)]
-24. What In-Context Learning "Learns" In-Context: Disentangling Task Recognition and Task Learning [[Paper](https://arxiv.org/abs/2305.09731)]
-25. The Learnability of In-Context Learning [[Paper](https://arxiv.org/abs/2303.07895)]
-26. Do Prompt-Based Models Really Understand the Meaning of Their Prompts? [[Paper](https://aclanthology.org/2022.naacl-main.167/)]
-27. Larger language models do in-context learning differently [[Paper](https://arxiv.org/abs/2303.03846)]
-28. Meta-in-context learning in large language models [[Paper](https://arxiv.org/abs/2305.12907)]
-29. Symbol tuning improves in-context learning in language models [[Paper](https://arxiv.org/abs/2305.08298)]
+</details>
 
-### Chain-of-Thought Reasoning
+<details>
+<summary><strong>Applications (47)</strong></summary>
 
-1. Automatic Chain of Thought Prompting in Large Language Models [[Paper](https://arxiv.org/abs/2210.03493)]
-2. Chain of Thought Prompting Elicits Reasoning in Large Language Models [[Paper](https://arxiv.org/abs/2201.11903)]
-3. STaR: Self-Taught Reasoner Bootstrapping Reasoning With Reasoning [[Paper](https://arxiv.org/abs/2203.14465)]
-4. Large language models are zero-shot reasoners [[Paper](https://arxiv.org/abs/2205.11916)]
-5. Automatic Chain of Thought Prompting in Large Language Models [[Paper](http://arxiv.org/abs/2210.03493)]
-6. Complexity-Based Prompting for Multi-Step Reasoning [[Paper](https://arxiv.org/abs/2210.00720)]
-7. Language Models are Multilingual Chain-of-Thought Reasoners [[Paper](https://arxiv.org/abs/2210.03057)]
-8. Rationale-Augmented Ensembles in Language Models [[Paper](https://arxiv.org/abs/2207.00747)]
-9. Least-to-Most Prompting Enables Complex Reasoning in Large Language Models [[Paper](https://arxiv.org/abs/2205.10625)]
-10. Multimodal Chain-of-Thought Reasoning in Language Models [[Paper](https://arxiv.org/abs/2302.00923)]
-11. Self-Consistency Improves Chain of Thought Reasoning in Language Models [[Paper](https://arxiv.org/abs/2203.11171)]
-12. Large Language Models Can Self-Improve [[Paper](https://arxiv.org/abs/2210.11610)]
-13. Training Verifiers to Solve Math Word Problems [[Paper](https://arxiv.org/abs/2110.14168)]
-14. On the Advance of Making Language Models Better Reasoners [[Paper](https://arxiv.org/abs/2206.02336)]
-15. Large Language Models are reasoners with Self-Verification [[Paper](https://arxiv.org/abs/2212.09561)]
-16. Teaching small language models to reason [[Paper](https://arxiv.org/abs/2212.08410)]
-17. Large language models are reasoning teachers [[Paper](https://arxiv.org/abs/2212.10071)]
-18. The Unreliability of Explanations in Few-shot Prompting for Textual Reasoning [[Paper](https://arxiv.org/abs/2205.03401)]
-19. Scaling Instruction-Finetuned Language Models [[Paper](https://arxiv.org/abs/2210.11416)]
-20. Solving Quantitative Reasoning Problems with Language Models [[Paper](https://arxiv.org/abs/2206.14858)]
-21. Text and patterns: For effective chain of thought, it takes two to tango [[Paper](https://arxiv.org/abs/2209.07686)]
-22. Challenging BIG-Bench tasks and whether chain-of-thought can solve them [[Paper](http://arxiv.org/abs/2210.09261)]
-23. Reasoning with Language Model Prompting: A Survey [[Paper](https://arxiv.org/abs/2212.09597)]
-24. Towards Reasoning in Large Language Models: A Survey [[Paper](https://arxiv.org/abs/2212.10403)]
+- **2026** — Ji Wang et al.. “[Application of multi-agent in energy materials research](https://doi.org/10.1360/csb-2025-5793).” *Chinese Science Bulletin (Chinese Version)*. `ha_hai00675`
+- **2026** — Dacheng Dai et al.. “[Human-Centered AI in Sleep Health Management: Scoping Review of Stakeholder Perspectives and Co-Design Practices.](https://doi.org/10.2196/93779).” *Journal of Medical Internet Research*. `ha_hai02790`
+- **2026** — Aqi Dong et al.. “[Human–AI Collaboration Across Decision Support, Autonomous Systems, and LLM Agents: A Systematic Review and Collaboration Convergence Framework](https://doi.org/10.3390/su18115313).” *Sustainability*. `ha_hai02681`
+- **2025** — Fan, Zhihao and Wei, Lai and Tang, Jialong and Chen, Wei and Siyuan, Wang and Wei, Zhongyu and Huang, Fei. “Ai hospital: Benchmarking large language models in a multi-agent medical interaction simulator.” *Proceedings of the 31st International Conference on Computational Linguistics*. `fan2024ai`
+- **2025** — Su, Zhenpeng and Xing, W and Lin, Zijia and Xiong, Yizhe and Lv, Minxuan and Ma, Guangyuan and Chen, Hui and Hu, Songlin and Ding, Guiguang. “Cartesianmoe: Boosting knowledge sharing among experts via cartesian product routing in mixture-of-experts.” *Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)*. `su2024cartesianmoe`
+- **2025** — Xu, Yongxin and Jiang, Xinke and Chu, Xu and Qiu, Rihong and Feng, Yujie and Ding, Hongxin and Zhao, Junfeng and Wang, Yasha and Xie, Bing. “DearLLM: Enhancing Personalized Healthcare via Large Language Models-Deduced Feature Correlations.” *Proceedings of the AAAI Conference on Artificial Intelligence*. `xu2025dearllm`
+- **2025** — DeepSeek{-}AI. “[DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning](https://doi.org/10.48550/arxiv.2501.12948).” *CoRR*. `guo2025deepseek`
+- **2025** — Bao, Guangsheng and Zhang, Hongbo and Wang, Cunxiang and Yang, Linyi and Zhang, Yue. “How likely do llms with cot mimic human reasoning?.” *Proceedings of the 31st International Conference on Computational Linguistics*. `bao2024likely`
+- **2025** — Wang, Yuchi and Guo, Junliang and Bai, Jianhong and Yu, Runyi and He, Tianyu and Tan, Xu and Sun, Xu and Bian, Jiang. “Instructavatar: Text-guided emotion and motion control for avatar generation.” *Proceedings of the AAAI Conference on Artificial Intelligence*. `wang2025instructavatar`
+- **2025** — He, Qiyuan and Wang, Yizhong and Yu, Jianfei and Wang, Wenya. “Language Models over Large-Scale Knowledge Base: on Capacity, Flexibility and Reasoning for New Facts.” *Proceedings of the 31st International Conference on Computational Linguistics*. `he2025language`
+- **2025** — Qwen Team. “[Qwen3 Technical Report](https://doi.org/10.48550/arxiv.2505.09388).” *CoRR*. `bai2023qwen`
+- **2025** — Rizwan Qureshi and Ranjan Sapkota and Abbas Shah and Amgad Muneer and Anas Zafar and Ashmal Vayani and Maged Shoman and Abdelrahman B. M. Eldaly and Kai Zhang and Ferhat Sadak and Shaina Raza and Xinqi Fan and Ravid Shwartz{-}Ziv and Hong Yan and Vinjia Jain and Aman Chadha and Manoj Karkee and Jia Wu and Seyedali Mirjalili. “[Thinking Beyond Tokens: From Brain-Inspired Intelligence to Cognitive Foundations for Artificial General Intelligence and its Societal Impact](https://doi.org/10.48550/arxiv.2507.00951).” *CoRR*. `qureshi2025thinking`
+- **2024** — Zhisheng Zheng and Puyuan Peng and Ziyang Ma and Xie Chen and Eunsol Choi and David Harwath. “[{BAT:} Learning to Reason about Spatial Sounds with Large Language Models](https://proceedings.mlr.press/v235/zheng24i.html).” *Forty-first International Conference on Machine Learning, {ICML} 2024, Vienna, Austria, July 21-27, 2024*. `zheng2024bat`
+- **2024** — Srinivasan, Arvind and Ellemose, Johannes and Butcher, Peter WS and Ritsos, Panagiotis D and Elmqvist, Niklas. “Attention-Aware Visualization: Tracking and Responding to User Perception Over Time.” *IEEE Transactions on Visualization and Computer Graphics*. `srinivasan2024attention`
+- **2024** — Gupta, Kunal and Zhang, Yuewei and Gunasekaran, Tamil Selvan and Krishna, Nanditha and Pai, Yun Suen and Billinghurst, Mark. “Caevr: Biosignals-driven context-aware empathy in virtual reality.” *IEEE Transactions on Visualization and Computer Graphics*. `gupta2024caevr`
+- **2024** — Li, Dawei and Yang, Shu and Tan, Zhen and Baik, Jae Young and Yun, Sukwon and Lee, Joseph and Chacko, Aaron and Hou, Bojian and Duong-Tran, Duy and Ding, Ying and others. “Dalk: Dynamic co-augmentation of llms and kg to answer alzheimer’s disease questions with scientific literature.” *Findings of the Association for Computational Linguistics: EMNLP 2024*. `li2024dalk`
+- **2024** — Pedreschi, Dino and Pappalardo, Luca and Ferragina, Emanuele and Baeza-Yates, Ricardo and Barab{\\'a}si, Albert-L{\\'a}szl{\\'o} and Dignum, Frank and Dignum, Virginia and Eliassi-Rad, Tina and Giannotti, Fosca and Kert{\\'e}sz, J{\\'a}nos and others. “Human-AI coevolution.” *Artificial Intelligence*. `pedreschi2024human`
+- **2024** — Amayuelas, Alfonso and Wong, Kyle and Pan, Liangming and Chen, Wenhu and Wang, William Yang. “Knowledge of knowledge: Exploring known-unknowns uncertainty with large language models.” *Findings of the Association for Computational Linguistics: ACL 2024*. `amayuelas2023knowledge`
+- **2024** — Kwon, Taeyoon and Ong, Kai Tzu-iunn and Kang, Dongjin and Moon, Seungjun and Lee, Jeong Ryong and Hwang, Dosik and Sohn, Beomseok and Sim, Yongsik and Lee, Dongha and Yeo, Jinyoung. “Large language models are clinical reasoners: Reasoning-aware diagnosis framework with prompt-generated rationales.” *Proceedings of the AAAI conference on artificial intelligence*. `kwon2024large`
+- **2024** — Javaid, Shumaila and Fahim, Hamza and He, Bin and Saeed, Nasir. “Large language models for UAVs: Current state and pathways to the future.” *IEEE Open Journal of Vehicular Technology*. `javaid2024large`
+- **2024** — Zhang, Kai and Kang, Yangyang and Zhao, Fubang and Liu, Xiaozhong. “Llm-based medical assistant personalization with short-and long-term memory coordination.” *Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)*. `zhang2023llm`
+- **2024** — Sangho Suh et al.. “[Luminate: Structured Generation and Exploration of Design Space with Large Language Models for Human-AI Co-Creation](https://doi.org/10.1145/3613904.3642400).” *Proceedings of the CHI Conference on Human Factors in Computing Systems*. `ha_hai03545`
+- **2024** — Liu, Yixin and Shi, Kejian and He, Katherine and Ye, Longtian and Fabbri, Alexander Richard and Liu, Pengfei and Radev, Dragomir and Cohan, Arman. “On learning to summarize with large language models as references.” *Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)*. `liu2023learning`
+- **2024** — Wang, Qineng and Wang, Zihao and Su, Ying and Tong, Hanghang and Song, Yangqiu. “Rethinking the bounds of llm reasoning: Are multi-agent discussions the key?.” *Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)*. `wang2024rethinking`
+- **2024** — Li, Zhuowan and Li, Cheng and Zhang, Mingyang and Mei, Qiaozhu and Bendersky, Michael. “Retrieval augmented generation or long-context llms? a comprehensive study and hybrid approach.” *Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: Industry Track*. `li2024retrieval`
+- **2024** — Qian, Cheng and He, Bingxiang and Zhuang, Zhong and Deng, Jia and Qin, Yujia and Cong, Xin and Zhang, Zhong and Zhou, Jie and Lin, Yankai and Liu, Zhiyuan and others. “Tell me more! towards implicit user intention understanding of language model driven agents.” *Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)*. `qian2024tell`
+- **2023** — OpenAI. “[{GPT-4} Technical Report](https://doi.org/10.48550/arxiv.2303.08774).” *CoRR*. `achiam2023gpt`
+- **2023** — Wysocki, Oskar and Davies, Jessica Katharine and Vigo, Markel and Armstrong, Anne Caroline and Landers, D{\\'o}nal and Lee, Rebecca and Freitas, Andr{\\'e}. “Assessing the communication gap between AI models and healthcare professionals: Explainability, utility and trust in AI-driven clinical decision-making.” *Artificial Intelligence*. `wysocki2023assessing`
+- **2023** — Kumar, Shivani and Mondal, Ishani and Akhtar, Md Shad and Chakraborty, Tanmoy. “Explaining (sarcastic) utterances to enhance affect understanding in multimodal dialogues.” *Proceedings of the AAAI conference on artificial intelligence*. `kumar2023explaining`
+- **2023** — Gemini Team. “[Gemini: {A} Family of Highly Capable Multimodal Models](https://doi.org/10.48550/arxiv.2312.11805).” *CoRR*. `team2023gemini`
+- **2023** — Zhang, Zihan and Fang, Meng and Chen, Ling and Namazi-Rad, Mohammad-Reza and Wang, Jun. “How do large language models capture the ever-changing world knowledge? a review of recent advances.” *Proceedings of the 2023 conference on empirical methods in natural language processing*. `zhang2023large`
+- **2023** — Thirunavukarasu, Arun James and Ting, Darren Shu Jeng and Elangovan, Kabilan and Gutierrez, Laura and Tan, Ting Fang and Ting, Daniel Shu Wei. “Large language models in medicine.” *Nature medicine*. `thirunavukarasu2023large`
+- **2023** — Wu, Hai and Wen, Chenglu and Li, Wei and Li, Xin and Yang, Ruigang and Wang, Cheng. “Transformation-equivariant 3d object detection for autonomous driving.” *Proceedings of the AAAI Conference on Artificial Intelligence*. `wu2023transformation`
+- **2022** — Woodward, Julia and Ruiz, Jaime. “Analytic review of using augmented reality for situational awareness.” *IEEE Transactions on Visualization and Computer Graphics*. `woodward2022analytic`
+- **2022** — Sun, Zehua and Ke, Qiuhong and Rahmani, Hossein and Bennamoun, Mohammed and Wang, Gang and Liu, Jun. “Human action recognition from various data modalities: A review.” *IEEE transactions on pattern analysis and machine intelligence*. `sun2022human`
+- **2022** — Fedus, William and Zoph, Barret and Shazeer, Noam. “Switch transformers: Scaling to trillion parameter models with simple and efficient sparsity.” *Journal of Machine Learning Research*. `fedus2022switch`
+- **2022** — Zhou, Taotao and Han, Te and Droguett, Enrique Lopez. “Towards trustworthy machine fault diagnosis: A probabilistic Bayesian deep learning framework.” *Reliability Engineering \\& System Safety*. `zhou2022towards`
+- **2020** — Liu, Jialun and Sun, Yifan and Han, Chuchu and Dou, Zhaopeng and Li, Wenhui. “Deep representation learning on long-tailed data: A learnable embedding augmentation perspective.” *Proceedings of the IEEE/CVF conference on computer vision and pattern recognition*. `liu2020deep`
+- **2020** — Loghin, Dumitrel and Cai, Shaofeng and Chen, Gang and Dinh, Tien Tuan Anh and Fan, Feiyi and Lin, Qian and Ng, Janice and Ooi, Beng Chin and Sun, Xutao and Ta, Quang-Trung and others. “The disruptions of 5G on data-driven technologies and applications.” *IEEE transactions on knowledge and data engineering*. `loghin2020disruptions`
+- **2019** — Shoujin Wang and Liang Hu and Yan Wang and Longbing Cao and Quan Z. Sheng and Mehmet A. Orgun. “[Sequential Recommender Systems: Challenges, Progress and Prospects](https://doi.org/10.24963/ijcai.2019/883).” *Proceedings of the Twenty-Eighth International Joint Conference on Artificial Intelligence, {IJCAI} 2019, Macao, China, August 10-16, 2019*. `wang2019sequential`
+- **2017** — Vaswani, Ashish and Shazeer, Noam and Parmar, Niki and Uszkoreit, Jakob and Jones, Llion and Gomez, Aidan N and Kaiser, {\\L}ukasz and Polosukhin, Illia. “Attention is all you need.” *Advances in neural information processing systems*. `vaswani2017attention`
+- **2013** — Broeksema, Bertjan and Baudel, Thomas and Telea, Alex and Crisafulli, Paolo. “Decision exploration lab: A visual analytics solution for decision management.” *IEEE Transactions on Visualization and Computer Graphics*. `broeksema2013decision`
+- **2012** — Sharma, Abhishek and Forbus, Kenneth. “Modeling the evolution of knowledge in learning systems.” *Proceedings of the AAAI Conference on Artificial Intelligence*. `sharma2012modeling`
+- **2005** — Liao, Shu-Hsien. “Expert system methodologies and applications—a decade review from 1995 to 2004.” *Expert systems with applications*. `liao2005expert`
+- **2000** — Hollan, James and Hutchins, Edwin and Kirsh, David. “Distributed cognition: toward a new foundation for human-computer interaction research.” *ACM Transactions on Computer-Human Interaction (TOCHI)*. `hollan2000distributed`
+- **1997** — Daniel, Milan and H{\\'a}jek, Petr and Nguyen, Phuong Hoang. “CADIAG-2 and MYCIN-like systems.” *Artificial Intelligence in Medicine*. `daniel1997cadiag`
+- **1981** — Buchanan, Bruce G and Feigenbaum, Edward A. “DENDRAL and Meta-DENDRAL: Their applications dimension.” *Readings in artificial intelligence*. `buchanan1981dendral`
 
-### Planning for Complex Task Solving
+</details>
 
-1. Least-to-Most Prompting Enables Complex Reasoning in Large Language Models [[Paper](https://openreview.net/forum?id=WZH7099tgfM)]
-2. PAL: Program-aided Language Models [[Paper](https://openreview.net/forum?id=M1fd9Z00sj)]
-3. Plan-and-Solve Prompting: Improving Zero-Shot Chain-of-Thought Reasoning by Large Language Models [[Paper](https://arxiv.org/abs/2305.04091)]
-4. ProgPrompt: Generating Situated Robot Task Plans using Large Language Models [[Paper](https://arxiv.org/abs/2209.11302)]
-5. Tree of Thoughts: Deliberate Problem Solving with Large Language Models [[Paper](https://arxiv.org/abs/2305.10601)]
-6. Voyager: An Open-Ended Embodied Agent with Large Language Models [[Paper](https://arxiv.org/abs/2305.16291)]
-7. Reflexion: Language Agents with Verbal Reinforcement Learning [[Paper](https://arxiv.org/abs/2303.11366)]
-8. Multimodal Procedural Planning via Dual Text-Image Prompting [[Paper](https://arxiv.org/abs/2305.01795)]
-9. Self-planning Code Generation with Large Language Model [[Paper](https://arxiv.org/abs/2303.06689)]
-10. Decomposed Prompting: A Modular Approach for Solving Complex Tasks [[Paper](https://openreview.net/forum?id=_nGgzQjzaRy)]
-11. Toolformer: Language Models Can Teach Themselves to Use Tools [[Paper](https://arxiv.org/abs/2302.04761)]
-12. HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face [[Paper](https://arxiv.org/abs/2303.17580)]
-13. Faithful Chain-of-Thought Reasoning [[Paper](https://arxiv.org/abs/2301.13379)]
-14. LLM+P: Empowering Large Language Models with Optimal Planning Proficiency [[Paper](https://arxiv.org/abs/2304.11477)]
-15. Reasoning with Language Model is Planning with World Model [[Paper](https://arxiv.org/abs/2305.14992)]
-16. Generative Agents: Interactive Simulacra of Human Behavior [[Paper](https://arxiv.org/abs/2304.03442)]
-17. ReAct: Synergizing Reasoning and Acting in Language Models [[Paper](https://openreview.net/forum?id=WE_vluYUL-X)]
-18. ChatCoT: Tool-Augmented Chain-of-Thought Reasoning on Chat-based Large Language Models [[Paper](https://arxiv.org/abs/2305.14323)]
-19. Describe, Explain, Plan and Select: Interactive Planning with Large Language Models Enables Open-World Multi-Task Agents [[Paper](https://arxiv.org/abs/2302.01560)]
-20. AdaPlanner: Adaptive Planning from Feedback with Language Models [[Paper](https://arxiv.org/abs/2305.16653)]
+<details>
+<summary><strong>Deployment and infrastructure (4)</strong></summary>
 
+- **2026** — Ankur Srivastava et al.. “[Agentic AI in services: orchestrating human–machine synergy for service excellence](https://doi.org/10.1108/ijqss-03-2026-303).” *International Journal of Quality and Service Sciences*. `ha_hai00384`
+- **2026** — Stefano Palermi et al.. “[Large language models in sports cardiology: Challenges, governance, and human-in-the-loop integration](https://doi.org/10.1016/j.pcad.2026.07.005).” *Progress in Cardiovascular Diseases*. `ha_hai03289`
+- **2025** — Raza, Shaina and Qureshi, Rizwan and others. “Who is Responsible? The Data, Models, Users or Regulations? A Comprehensive Survey on Responsible Generative AI for a Sustainable Future.” *arXiv preprint arXiv:2502.08650*. `raza2025responsible`
+- **2023** — Tang, Xinyu and Guo, Cheng and Choo, Kim-Kwang Raymond and Liu, Yining. “An efficient and dynamic privacy-preserving federated learning system for edge computing.” *IEEE Transactions on Information Forensics and Security*. `tang2023efficient`
 
-### Capacity Evaluation
+</details>
 
-1. Measuring Massive Multitask Language Understanding [[Paper](http://arxiv.org/abs/2009.03300v3)]
-2. Persistent Anti-Muslim Bias in Large Language Models [[Paper](http://arxiv.org/abs/2101.05783v2)]
-3. Understanding the Capabilities, Limitations, and Societal Impact of Large Language Models [[Paper](http://arxiv.org/abs/2102.02503v1)]
-4. BEHAVIOR: Benchmark for Everyday Household Activities in Virtual, Interactive, and Ecological Environments [[Paper](http://arxiv.org/abs/2108.03332v1)]
-5. Program Synthesis with Large Language Models [[Paper](http://arxiv.org/abs/2108.07732v1)]
-6. Training Verifiers to Solve Math Word Problems [[Paper](http://arxiv.org/abs/2110.14168v2)]
-7. Show Your Work: Scratchpads for Intermediate Computation with Language Models [[Paper](http://arxiv.org/abs/2112.00114v1)]
-8. Language Models as Zero-Shot Planners: Extracting Actionable Knowledge for Embodied Agents [[Paper](http://arxiv.org/abs/2201.07207v2)]
-9. Chain-of-Thought Prompting Elicits Reasoning in Large Language Models [[Paper](http://arxiv.org/abs/2201.11903v6)]
-10. Training language models to follow instructions with human feedback [[Paper](http://arxiv.org/abs/2203.02155v1)]
-11. Competition-Level Code Generation with AlphaCode [[Paper](http://arxiv.org/abs/2203.07814v1)]
-12. Do As I Can, Not As I Say: Grounding Language in Robotic Affordances [[Paper](http://arxiv.org/abs/2204.01691v2)]
-13. Training a Helpful and Harmless Assistant with Reinforcement Learning from Human Feedback [[Paper](http://arxiv.org/abs/2204.05862v1)]
-14. Autoformalization with Large Language Models [[Paper](http://arxiv.org/abs/2205.12615v1)]
-15. Beyond the Imitation Game: Quantifying and extrapolating the capabilities of language models [[Paper](https://arxiv.org/abs/2206.04615)]
-16. Exploring Length Generalization in Large Language Models [[Paper](http://arxiv.org/abs/2207.04901v2)]
-17. Few-shot Learning with Retrieval Augmented Language Models [[Paper](https://arxiv.org/abs/2208.03299)]
-18. Limitations of Language Models in Arithmetic and Symbolic Induction [[Paper](http://arxiv.org/abs/2208.05051v1)]
-19. Code as Policies: Language Model Programs for Embodied Control [[Paper](http://arxiv.org/abs/2209.07753v3)]
-20. ProgPrompt: Generating Situated Robot Task Plans using Large Language Models [[Paper](http://arxiv.org/abs/2209.11302v1)]
-21. Law Informs Code: A Legal Informatics Approach to Aligning Artificial Intelligence with Humans [[Paper](http://arxiv.org/abs/2209.13020v13)]
-22. Language Models Are Greedy Reasoners: A Systematic Formal Analysis of Chain-of-Thought [[Paper](http://arxiv.org/abs/2210.01240v4)]
-23. Language Models are Multilingual Chain-of-Thought Reasoners [[Paper](http://arxiv.org/abs/2210.03057v1)]
-24. Re3: Generating Longer Stories With Recursive Reprompting and Revision [[Paper](http://arxiv.org/abs/2210.06774v3)]
-25. Language Models of Code are Few-Shot Commonsense Learners [[Paper](http://arxiv.org/abs/2210.07128v3)]
-26. Challenging BIG-Bench Tasks and Whether Chain-of-Thought Can Solve Them [[Paper](http://arxiv.org/abs/2210.09261v1)]
-27. Large Language Models Can Self-Improve [[Paper](https://arxiv.org/abs/2210.11610)]
-28. Draft, Sketch, and Prove: Guiding Formal Theorem Provers with Informal Proofs [[Paper](http://arxiv.org/abs/2210.12283v3)]
-29. Holistic Evaluation of Language Models [[Paper](https://arxiv.org/abs/2211.09110)]
-30. PAL: Program-aided Language Models [[Paper](https://arxiv.org/abs/2211.10435)]
-31. Legal Prompt Engineering for Multilingual Legal Judgement Prediction [[Paper](http://arxiv.org/abs/2212.02199v1)]
-32. How Does ChatGPT Perform on the Medical Licensing Exams? The Implications of Large Language Models for Medical Education and Knowledge Assessment [[Paper](https://www.medrxiv.org/content/10.1101/2022.12.23.22283901v1)]
-33. ChatGPT: The End of Online Exam Integrity? [[Paper](http://arxiv.org/abs/2212.09292v1)]
-34. Large Language Models are reasoners with Self-Verification [[Paper](https://arxiv.org/abs/2212.09561)]
-35. Self-Instruct: Aligning Language Model with Self Generated Instructions [[Paper](http://arxiv.org/abs/2212.10560v1)]
-36. ChatGPT Makes Medicine Easy to Swallow: An Exploratory Case Study on Simplified Radiology Reports [[Paper](http://arxiv.org/abs/2212.14882v1)]
-37. The End of Programming [[Paper](https://cacm.acm.org/magazines/2023/1/267976-the-end-of-programming/fulltext)]
-38. Chatgpt goes to law school [[Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4335905)]
-39. How Close is ChatGPT to Human Experts? Comparison Corpus, Evaluation, and Detection [[Paper](https://arxiv.org/abs/2301.07597v1)]
-40. Is ChatGPT A Good Translator? A Preliminary Study [[Paper](https://arxiv.org/abs/2301.08745v3)]
-41. Could an Artificial-Intelligence agent pass an introductory physics course? [[Paper](https://arxiv.org/abs/2301.12127v2)]
-42. Mathematical Capabilities of ChatGPT [[Paper](https://arxiv.org/abs/2301.13867v1)]
-43. Synthetic Prompting: Generating Chain-of-Thought Demonstrations for Large Language Models [[Paper](http://arxiv.org/abs/2302.00618v1)]
-44. Grounding Large Language Models in Interactive Environments with Online Reinforcement Learning [[Paper](https://arxiv.org/abs/2302.02662v1)]
-45. Evaluating ChatGPT as an Adjunct for Radiologic Decision-Making [[Paper](https://www.medrxiv.org/content/10.1101/2023.02.02.23285399v1)]
-46. Theory of Mind May Have Spontaneously Emerged in Large Language Models. [[Paper](http://arxiv.org/abs/2302.02083v3)]
-47. A Categorical Archive of ChatGPT Failures [[Paper](https://arxiv.org/abs/2302.03494v7)]
-48. A Multitask, Multilingual, Multimodal Evaluation of ChatGPT on Reasoning, Hallucination, and Interactivity [[Paper](http://arxiv.org/abs/2302.04023v2)]
-49. Toolformer: Language Models Can Teach Themselves to Use Tools [[Paper](http://arxiv.org/abs/2302.04761v1)]
-50. Is ChatGPT a General-Purpose Natural Language Processing Task Solver?. [[Paper](http://arxiv.org/abs/2302.06476v2)]
-51. How Good Are GPT Models at Machine Translation? A Comprehensive Evaluation [[Paper](http://arxiv.org/abs/2302.09210)]
-52. Can ChatGPT Understand Too? A Comparative Study on ChatGPT and Fine-tuned BERT [[Paper](https://arxiv.org/abs/2302.10198v2)]
-53. Zero-Shot Information Extraction via Chatting with ChatGPT [[Paper](https://arxiv.org/abs/2302.10205v1)]
-54. ChatGPT: Jack of all trades, master of none [[Paper](http://arxiv.org/abs/2302.10724v1)]
-55. On the Robustness of ChatGPT: An Adversarial and Out-of-distribution Perspective [[Paper](https://arxiv.org/abs/2302.12095v4)]
-56. Check Your Facts and Try Again: Improving Large Language Models with External Knowledge and Automated Feedback [[Paper](http://arxiv.org/abs/2302.12813v3)]
-57. An Independent Evaluation of ChatGPT on Mathematical Word Problems (MWP) [[Paper](https://arxiv.org/abs/2302.13814v2)]
-58. How Robust is GPT-3.5 to Predecessors? A Comprehensive Study on Language Understanding Tasks [[Paper](http://arxiv.org/abs/2303.00293v1)]
-59. The utility of ChatGPT for cancer treatment information [[Paper](https://www.medrxiv.org/content/10.1101/2023.03.16.23287316v1)]
-60. Can ChatGPT Assess Human Personalities? A General Evaluation Framework [[Paper](https://arxiv.org/abs/2303.01248v2)]
-61. Will Affective Computing Emerge from Foundation Models and General AI? A First Evaluation on ChatGPT [[Paper](https://arxiv.org/abs/2303.03186v1)]
-62. Exploring the Feasibility of ChatGPT for Event Extraction [[Paper](https://arxiv.org/abs/2303.03836v2)]
-63. Does Synthetic Data Generation of LLMs Help Clinical Text Mining? [[Paper](http://arxiv.org/abs/2303.04360v1)]
-64. Consistency Analysis of ChatGPT"**. *Myeongjun Jang et al.* arXiv 2023. [[Paper](http://arxiv.org/abs/2303.06273v1)]
-65. Self-planning Code Generation with Large Language Model"**. *Shun Zhang et al.* ICLR 2023. [[Paper](http://arxiv.org/abs/2303.06689v1)]
-66. Evaluation of ChatGPT as a Question Answering System for Answering Complex Questions [[Paper](https://arxiv.org/abs/2303.07992)]
-67. GPT-4 Technical Report [[Paper](http://arxiv.org/abs/2303.08774v3)]
-68. A Short Survey of Viewing Large Language Models in Legal Aspect [[Paper](http://arxiv.org/abs/2303.09136v1)]
-69. ChatGPT Participates in a Computer Science Exam [[Paper](https://arxiv.org/abs/2303.09461v2)]
-70. A Comprehensive Capability Analysis of GPT-3 and GPT-3.5 Series Models [[Paper](https://arxiv.org/abs/2303.10420v1)]
-71. On the Educational Impact of ChatGPT: Is Artificial Intelligence Ready to Obtain a University Degree? [[Paper](http://arxiv.org/abs/2303.11146v1)]
-72. Sparks of Artificial General Intelligence: Early experiments with GPT-4 [[Paper](http://arxiv.org/abs/2303.12712v3)]
-73. Is ChatGPT A Good Keyphrase Generator? A Preliminary Study [[Paper](https://arxiv.org/abs/2303.13001v1)]
-74. Capabilities of GPT-4 on Medical Challenge Problems [[Paper](https://arxiv.org/abs/2303.13375v1)]
-75. Can we trust the evaluation on ChatGPT? [[Paper](https://arxiv.org/abs/2303.12767)]
-76. ChatGPT Outperforms Crowd-Workers for Text-Annotation Tasks [[Paper](http://arxiv.org/abs/2303.15056v1)]
-77. Evaluation of ChatGPT for NLP-based Mental Health Applications [[Paper](https://arxiv.org/abs/2303.15727v1)]
-78. ChatGPT is a Knowledgeable but Inexperienced Solver: An Investigation of Commonsense Problem in Large Language Models [[Paper](http://arxiv.org/abs/2303.16421v1)]
-79. Evaluating GPT-3.5 and GPT-4 Models on Brazilian University Admission Exams [[Paper](https://arxiv.org/abs/2303.17003v1)]
-80. Humans in Humans Out: On GPT Converging Toward Common Sense in both Success and Failure [[Paper](https://arxiv.org/abs/2303.17276v1)]
-81. Yes but.. Can ChatGPT Identify Entities in Historical Documents? [[Paper](https://arxiv.org/abs/2303.17322v1)]
-82. Uncovering ChatGPT's Capabilities in Recommender Systems [[Paper](https://arxiv.org/abs/2305.02182)]
-83. Editing Large Language Models: Problems, Methods, and Opportunities [[Paper](https://arxiv.org/abs/2305.13172)]
-84. Red teaming ChatGPT via Jailbreaking: Bias, Robustness, Reliability and Toxicity [[Paper](https://arxiv.org/abs/2301.12867)]
-85. On Robustness of Prompt-based Semantic Parsing with Large Pre-trained Language Model: An Empirical Study on Codex [[Paper](https://arxiv.org/abs/2301.12868)]
-86. A Systematic Study and Comprehensive Evaluation of ChatGPT on Benchmark Datasets [[Paper]](https://arxiv.org/abs/2305.18486)
-87. Red-Teaming Large Language Models using Chain of Utterances for Safety-Alignment [[Paper](https://arxiv.org/abs/2308.09662)]
-88. A Comprehensive Study of Knowledge Editing for Large Language Models [[Paper](https://arxiv.org/abs/2401.01286)]
+## Inclusion boundaries
+
+Core records had to:
+
+- address an LLM, foundation model, generative model, or multimodal foundation model;
+- include substantive human input, oversight, decision making, collaboration, or interaction;
+- support at least one framework, design, evaluation, application, or deployment claim.
+
+Core exclusions covered model-only work, AI-to-AI coordination without a substantive human role, non-English records, records outside the core date window, non-scholarly outputs, and records with insufficient title/abstract information for a decision. Earlier framework and foundational records were evaluated in their separate track.
+
+## Important interpretation notes
+
+- **The 79 references are manuscript citations, not “79 studies included” in a systematic review.**
+- The deterministic screening stage is a reproducible title/abstract procedure, not a claim of dual-reviewer full-text screening of all 5,559 records.
+- The 90-record set is a prespecified representative citation quota.
+- Citation-route and exact-title/DOI supplementation entered the same merge, deduplication, screening, and provenance workflow.
+- arXiv records may have later peer-reviewed versions; readers should verify the version of record before reusing a citation.
+- Direct searches did not include every subscription database. OpenAlex and Crossref provided broader discovery and metadata coverage, while PubMed and arXiv supplied domain-specific retrieval.
+
+## Reproducibility and supplementary records
+
+The complete record-level audit trail is distributed with the manuscript as **Supplementary Data**. It includes:
+
+- source-specific query strings, timestamps, result limits, and retrieval logs;
+- raw occurrences and deduplicated records;
+- deterministic screening decisions and reason codes;
+- thematic clusters and representative scores;
+- the two independent 90-record assessment sheets;
+- agreement statistics and author adjudication;
+- the synchronized 79 retained and 11 non-retained decisions;
+- retained-reference provenance.
+
+This GitHub README is the public-facing literature map. It does not replace the record-level Supplementary Data or claim that every retrieved paper underwent full-text systematic-review screening.
+
+## How to use this repository
+
+- Use the thematic groups to locate literature relevant to a PCTS-AI space or evaluation problem.
+- Use the BibTeX keys to find the corresponding citations in the manuscript.
+- Check the Supplementary Data when reproducing the search or auditing a screening decision.
+- Verify DOI, publication status, and version-of-record metadata before reusing a reference.
+
+## Citation
+
+If this literature map or the PCTS-AI framework supports your work, please cite the accompanying manuscript:
+
+> Chunlong Han, Huansheng Ning, Feifei Shi, and Jianguo Ding. “A Survey on LLM Enabled Hybrid Human-AI.” Manuscript.
+
+Publication metadata will be added here when it becomes available.
+
+## Maintenance
+
+The collection is a frozen snapshot aligned with the revised manuscript rather than a continuously updated “awesome list.” Future updates should record the search date, source coverage, query changes, screening rules, and any changes to the retained-reference set.
