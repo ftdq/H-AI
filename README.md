@@ -1,10 +1,29 @@
-# H-AI: LLM-Enabled Hybrid Human–AI Literature Map
+﻿# H-AI: LLM-Enabled Hybrid Human–AI Literature Map
 
 This repository accompanies the manuscript **“A Survey on LLM Enabled Hybrid Human-AI.”** It provides a curated map of the literature used to examine how large language models (LLMs) are changing hybrid human–AI (H-AI) systems and to develop the Physical–Cyber–Thinking–Social Spaces for Artificial Intelligence (PCTS-AI) framework.
 
 The repository originally contained a broad list of LLM resources. The current version replaces that list with the literature set actually used in the revised manuscript and documents how the set was assembled.
 
-> **Snapshot status:** search executed on 4 August 2026; manuscript-level citation audit synchronized on 10 August 2026; README updated on 12 August 2026.
+> **Snapshot status:** search executed on 4 August 2026; manuscript-level citation audit synchronized on 10 August 2026; README documentation updated on 11 December 2026.
+
+## Contents
+
+- [Scope](#scope)
+- [PCTS-AI at a glance](#pcts-ai-at-a-glance)
+- [Design principles](#design-principles)
+- [Evaluation blueprint](#evaluation-blueprint)
+- [Application scenarios](#application-scenarios)
+- [Search strategy](#search-strategy)
+- [Review workflow](#review-workflow)
+- [Human assessment and adjudication](#human-assessment-and-adjudication)
+- [Final evidence map](#final-evidence-map)
+- [Curated reference collection](#curated-reference-collection)
+- [Inclusion boundaries](#inclusion-boundaries)
+- [Interpretation notes](#important-interpretation-notes)
+- [Reproducibility and supplementary records](#reproducibility-and-supplementary-records)
+- [How to use this repository](#how-to-use-this-repository)
+- [Citation](#citation)
+- [Maintenance](#maintenance)
 
 ## Scope
 
@@ -30,6 +49,77 @@ The work is a **structured scoping review and framework synthesis**, not a forma
 | Social Space | Coordination among people and AI agents | role clarity, trust calibration, handover, accountability, coordination overhead |
 
 PCTS-AI treats these spaces as coupled parts of one system rather than independent modules. The manuscript links the decomposition to runtime interfaces, candidate metrics, staged evaluation, and domain-specific profiles.
+
+![The PCTS-AI framework](figures/pcts-ai-framework.jpg)
+
+*Figure 1. The four spaces and the runtime state flows among them (manuscript Fig. 5).*
+
+Most cross-space failures originate at the interfaces, so the literature map is organized by both space and interface:
+
+| Interface | State exchanged | Typical failure |
+|---|---|---|
+| Physical–Cyber | sensor streams, rendered output, control commands | delayed or corrupted interaction data |
+| Cyber–Thinking | retrieved context, evidence, inference requests | stale, inconsistent, or incomplete context |
+| Thinking–Social | proposals, uncertainty, overrides, handover | unrecorded overrides, unclear ownership |
+| Cyber–Social | coordination messages, shared task state | lost or tampered messages, divergent state |
+| Physical–Social | alerts, task status, role cues | misrouted alerts, role ambiguity |
+
+## Design principles
+
+Five cross-space principles follow from the framework's foundations. Each is paired here with the decision it forces and the measure that indicates whether it is working. The full mapping, including the evaluation stage and the open research question, is Table V of the manuscript.
+
+| Principle | What it requires | How it is checked |
+|---|---|---|
+| **P1 Human authority** | One named decision owner per function; AI actions classified as advisory or executable, with an explicit grant before an action becomes executable. | user override rate, role ambiguity rate, appropriate intervention and unauthorized-action rates |
+| **P2 Reversibility and gating** | Proposed, confirmed, and applied states; rollback for reversible actions; confirmation with a stated reason for irreversible ones. | interaction latency, latency-budget compliance, rollback success rate, state recovery time |
+| **P3 Capability transparency** | Source provenance, capability boundaries, and an unsupported or uncertain tag on each claim or intermediate artifact. | hallucination rate, decision calibration error, claim inspection and user error-detection rates |
+| **P4 Cross-space consistency** | A shared state contract per interface with a timestamp, a maximum staleness, and a reconciliation rule for conflicting state. | end-to-end data latency, latency-budget compliance, state-inconsistency rate, reconciliation time |
+| **P5 Trust calibration** | Task-conditioned reliability and evidence cues instead of a static confidence claim; reliance audited across repeated trials. | trust calibration score, appropriate reliance rate, erroneous-suggestion adoption rate |
+
+## Evaluation blueprint
+
+```mermaid
+flowchart LR
+    S1["Stage 1<br/>each space in isolation"] --> S2["Stage 2<br/>space pairs and triples"]
+    S2 --> S3["Stage 3<br/>full system with users"]
+    S1 -.-> M1["per-space metrics<br/>prespecified protocol"]
+    S2 -.-> M2["injected delay, stale state,<br/>erroneous AI output"]
+    S3 -.-> M3["task outcome, override,<br/>error detection, calibration"]
+```
+
+Stage 1 checks each space against the per-space metrics under a prespecified protocol. Stage 2 tests coupling directly by injecting the failures that coupling predicts: communication delay, stale state, and erroneous AI output. Stage 3 evaluates the full system with users over repeated sessions rather than in a single exposure. When two designs are compared, the underlying model is held fixed so that differences are attributable to design rather than to model capability.
+
+## Application scenarios
+
+The repository uses two scenarios to show how the framework adapts. Both are design analyses, not validated deployments.
+
+### Smart healthcare: surgical assistance
+
+![Surgical assistance](figures/surgical-assistance.jpg)
+
+*Figure 2. Space-level roles in intelligent surgical assistance (manuscript Fig. 6).*
+
+| Space | Role in the scenario | Design concern |
+|---|---|---|
+| Physical | AR overlays of anatomy and vital signs; voice, gesture, and haptic control | keeping attention on the patient rather than the interface |
+| Cyber | intraoperative imaging, sensor, and record data; edge processing for latency-critical feedback | latency budget, data locality, audit path |
+| Thinking | real-time anomaly flags and evidence-linked suggestions | surgeon confirmation, uncertainty display, override logging |
+| Social | coordination of surgeons, anesthetists, nurses, and remote consultants | named owners for alerts and handovers |
+
+### Scientific discovery: target discovery
+
+![Target discovery](figures/target-discovery.jpg)
+
+*Figure 3. Space-level roles in early-stage target discovery (manuscript Fig. 7).*
+
+| Space | Role in the scenario | Design concern |
+|---|---|---|
+| Physical | inspection of molecular structures and interaction with AI assistants | cognitive cost of switching between representations |
+| Cyber | public and private databases, high-performance computing | provenance, versioning, reproducibility |
+| Thinking | literature synthesis, candidate targets with evidence, conflict flags | unsupported claims, uncertainty, researcher authority |
+| Social | coordination between computational biologists and medicinal chemists | handover logs, shared intermediate results, attribution |
+
+Safety-critical operations impose stricter requirements on the same four spaces, especially on latency, reliability, and accountability.
 
 ## Search strategy
 
@@ -71,7 +161,7 @@ flowchart TD
     F --> H["90 representative body-citation candidates"]
     H --> I["Independent assessment by two human research assistants"]
     I --> J["Author adjudication of 13 disagreements"]
-    J --> K["79 references retained in the revised manuscript"]
+    J --> K["79 references retained through screening"]
     J --> L["11 candidates not retained"]
 ```
 
@@ -87,7 +177,7 @@ flowchart TD
 | Initial exclusions | 559 | Records failing the deterministic scope rules |
 | Automated-stage exclusions | 2,069 | Boundary records plus initial exclusions |
 | Representative citation candidates | 90 | A prespecified manuscript-citation quota, not a corpus inclusion count |
-| Final manuscript references | 79 | References retained and cited after citation-fit review |
+| Final retained references | 79 | References retained through screening and cited after citation-fit review |
 | Candidates not retained | 11 | Records removed after citation-fit review |
 
 ## Human assessment and adjudication
@@ -119,6 +209,8 @@ The 79 retained references are assigned a primary theme for navigation. Many pap
 | Deployment and infrastructure | 4 |
 | **Total** | **79** |
 
+> The current manuscript cites one further foundational record, Ning and Liu (2015), which was added outside the screening track for the framework section. It is listed separately at the end of the curated collection and is not counted in this table.
+
 Citation-fit assessment classified **48 references as high fit** and **31 as conditional fit**. Provenance checking matched all **79/79 references** to the 5,559-record search pool. Their selection routes were:
 
 - 65 references carried forward from the manuscript and reconciled with the search pool;
@@ -127,7 +219,7 @@ Citation-fit assessment classified **48 references as high fit** and **31 as con
 
 ## Curated reference collection
 
-The entries below are the 79 references cited in the revised manuscript. The five groups are navigation labels, not mutually exclusive scientific categories. The BibTeX key is shown after each entry so that readers can map the list to the manuscript.
+The entries below are the references cited in the current manuscript. The first five groups contain the 79 references retained through screening; the final group contains one foundational record added outside that track. The groups are navigation labels, not mutually exclusive scientific categories. The BibTeX key is shown after each entry so that readers can map the list to the manuscript.
 
 <details>
 <summary><strong>Framework and foundations (13)</strong></summary>
@@ -238,6 +330,13 @@ The entries below are the 79 references cited in the revised manuscript. The fiv
 
 </details>
 
+<details>
+<summary><strong>Foundational record added outside screening (1)</strong></summary>
+
+- **2015** — Ning, Huansheng and Liu, Hong. “Cyber-physical-social-thinking space based science and technology framework for the Internet of Things.” *Science China Information Sciences*. `ning2015cpst`
+
+</details>
+
 ## Inclusion boundaries
 
 Core records had to:
@@ -250,7 +349,7 @@ Core exclusions covered model-only work, AI-to-AI coordination without a substan
 
 ## Important interpretation notes
 
-- **The 79 references are manuscript citations, not “79 studies included” in a systematic review.**
+- **The 79 references are manuscript citations, not “79 studies included” in a systematic review.** The current manuscript cites 80 references: the 79 retained through screening plus one foundational record (Ning and Liu, 2015) added outside the screening track for the framework section.
 - The deterministic screening stage is a reproducible title/abstract procedure, not a claim of dual-reviewer full-text screening of all 5,559 records.
 - The 90-record set is a prespecified representative citation quota.
 - Citation-route and exact-title/DOI supplementation entered the same merge, deduplication, screening, and provenance workflow.
@@ -273,6 +372,16 @@ The complete record-level audit trail is distributed with the manuscript as **Su
 This GitHub README is the public-facing literature map. It does not replace the record-level Supplementary Data or claim that every retrieved paper underwent full-text systematic-review screening.
 
 ## How to use this repository
+
+```mermaid
+flowchart TD
+    Q{"What are you looking for?"}
+    Q -->|"the framework"| A["PCTS-AI at a glance → Design principles"]
+    Q -->|"design guidance"| B["Design principles → Application scenarios"]
+    Q -->|"evaluation"| C["Evaluation blueprint → manuscript Table IV"]
+    Q -->|"literature"| D["Final evidence map → Curated reference collection"]
+    Q -->|"reproduction"| E["Review workflow → Reproducibility"]
+```
 
 - Use the thematic groups to locate literature relevant to a PCTS-AI space or evaluation problem.
 - Use the BibTeX keys to find the corresponding citations in the manuscript.
